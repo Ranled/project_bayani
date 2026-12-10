@@ -1,0 +1,8 @@
+# Allowlist only the public web app files so drafts, endorsement forms,
+# temporary Office lock files (~$*), and raw PSA HPQ PDFs stay private.
+*
+!.gitignore
+!README.md
+!index.html
+!Project_BAYANI_Simulator.html
+!BAYANNIHAN LOGO.png

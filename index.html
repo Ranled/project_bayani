@@ -1,0 +1,2780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Project BAYANI — Ibajay Priority Map and Budget Simulator</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    /* Warm Editorial Ivory + Pitch-Deck Maroon + Warm Ochre (Unslopped Tokens) */
+    --bg-backdrop: #EAE4DA;
+    --bg-canvas: #F7F4EE;
+    --bg-card: #FFFFFF;
+    --bg-raised: #EFEAE1;
+    --bg-raised-hover: #E6DFD3;
+
+    --border: rgba(31, 27, 22, 0.08);
+    --border-strong: rgba(31, 27, 22, 0.16);
+
+    /* Three text roles on light */
+    --ink: #1F1B16;
+    --ink-2: #5E554A;
+    --ink-muted: #7B7266;
+
+    /* Deep Maroon architectural rail & map dock (solid, zero hue gradients) */
+    --rail: #5B191F;
+    --rail-deep: #4A1318;
+    --rail-raised: #6D2229;
+    --rail-border: rgba(251, 248, 243, 0.14);
+    --rail-ink: #FBF8F3;
+    --rail-ink-2: #E4D2D4;
+    --rail-muted: #C6A9AC;
+
+    /* Single Primary Chrome Accent: Warm Ochre (AAA dark ink on fill; AA+ dark shade on white) */
+    --ochre: #D6A13C;
+    --ochre-hover: #C6902D;
+    --ochre-text-light: #8A5E10;
+    --ochre-soft: #F7EFE0;
+
+    /* Semantic & Map data tones (used inside data moments, never chrome clutter) */
+    --maroon-data: #8C1D24;
+    --maroon-soft: #F5E8E9;
+    --teal-data: #2D6F6B;
+    --teal-soft: #E6F0EF;
+    --slate-data: #5E554A;
+
+    /* Strict nested radii & 4px grid tokens */
+    --r-panel: 20px;
+    --r-card: 16px;
+    --r-control: 10px;
+    --r-sm: 6px;
+
+    --shadow-shell: 0 20px 48px rgba(31, 27, 22, 0.09);
+    --shadow-card: 0 2px 8px rgba(31, 27, 22, 0.04);
+    --shadow-float: 0 12px 28px rgba(31, 27, 22, 0.18);
+
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--ink);
+    background: var(--bg-backdrop);
+    padding: 16px;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .display {
+    font-family: 'Montserrat', 'Poppins', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  .tnum { font-variant-numeric: tabular-nums; }
+
+  button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+    outline: 2px solid var(--ochre);
+    outline-offset: 2px;
+  }
+
+  /* ==================== APP SHELL (EXACT REFERENCE PROPORTIONS) ==================== */
+  .app-shell {
+    max-width: 1480px;
+    min-height: calc(100vh - 32px);
+    margin: 0 auto;
+    background: var(--bg-canvas);
+    border-radius: var(--r-panel);
+    box-shadow: var(--shadow-shell);
+    border: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 248px minmax(0, 1fr);
+    overflow: clip;
+  }
+
+  /* ==================== LEFT MAROON SIDEBAR RAIL ==================== */
+  .sidebar {
+    background: var(--rail);
+    color: var(--rail-ink);
+    user-select: none;
+  }
+  .sidebar-inner {
+    position: sticky;
+    top: 0;
+    height: calc(100vh - 32px);
+    min-height: 680px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px 0 20px 0;
+  }
+
+  .sidebar-profile {
+    padding: 0 24px 24px 24px;
+    text-align: center;
+    border-bottom: 1px solid var(--rail-border);
+  }
+  .emblem-ring {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 12px auto;
+    border-radius: 50%;
+    padding: 4px;
+    border: 1.5px solid var(--ochre);
+    background: var(--rail-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .emblem-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .brand-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--rail-ink);
+    line-height: 1.25;
+  }
+  .brand-meta {
+    font-size: 12px;
+    color: var(--rail-muted);
+    margin-top: 4px;
+  }
+
+  /* Navigation with Sculpted Inverted Cutout Active State (Reference Signature) */
+  .nav-group {
+    padding: 20px 0 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .nav-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 44px;
+    padding: 0 20px;
+    border: none;
+    background: transparent;
+    color: var(--rail-ink-2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13.5px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 22px 0 0 22px;
+    transition: color 140ms var(--ease), background-color 140ms var(--ease);
+  }
+  .nav-item:hover {
+    color: var(--rail-ink);
+    background: rgba(251, 248, 243, 0.06);
+  }
+  .nav-item svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--ochre);
+    transition: color 140ms var(--ease);
+  }
+  .nav-item.active {
+    background: var(--bg-canvas);
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .nav-item.active svg {
+    color: var(--rail);
+  }
+  /* Sculpted concave corner fillets bridging sidebar to canvas */
+  .nav-item.active::before,
+  .nav-item.active::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+  }
+  .nav-item.active::before {
+    top: -20px;
+    background: radial-gradient(circle at 0 0, transparent 20px, var(--bg-canvas) 20.5px);
+  }
+  .nav-item.active::after {
+    bottom: -20px;
+    background: radial-gradient(circle at 0 20px, transparent 20px, var(--bg-canvas) 20.5px);
+  }
+
+  .sidebar-foot {
+    padding: 16px 20px 0 20px;
+    border-top: 1px solid var(--rail-border);
+  }
+  .foot-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ochre);
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .tier-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .tier-chip {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: var(--r-sm);
+    background: var(--rail-raised);
+    color: var(--rail-ink-2);
+    border: 1px solid var(--rail-border);
+  }
+  .tier-chip.accent {
+    background: var(--ochre);
+    color: var(--ink);
+    border-color: var(--ochre);
+  }
+  .sidebar-summary {
+    background: var(--rail-deep);
+    border: 1px solid var(--rail-border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .sum-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .sum-lbl { color: var(--rail-muted); }
+  .sum-val {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: var(--rail-ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .sum-val.ochre { color: var(--ochre); }
+  .sum-foot {
+    margin-top: 4px;
+    padding-top: 8px;
+    border-top: 1px solid var(--rail-border);
+    font-size: 11px;
+    color: var(--rail-muted);
+    text-align: center;
+  }
+
+  /* ==================== MAIN FLUID WORKSPACE ==================== */
+  .main-area {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+  }
+
+  /* Mobile topbar (hidden on desktop) */
+  .mobile-bar {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--rail);
+    color: var(--rail-ink);
+    padding: 12px 16px;
+    border-radius: 12px;
+  }
+
+  /* ==================== TOP WHITE COMMAND BAR (REFERENCE TOP CARD) ==================== */
+  .command-card {
+    background: var(--bg-card);
+    border-radius: var(--r-card);
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cmd-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .cmd-pill-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 14px;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: var(--r-control);
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .cmd-pill-box svg {
+    width: 16px;
+    height: 16px;
+    color: var(--ink-muted);
+    flex-shrink: 0;
+  }
+  .cmd-budget-group {
+    flex: 1.2;
+    min-width: 260px;
+    justify-content: space-between;
+  }
+  .cmd-budget-input-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .cmd-budget-input-wrap span {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: var(--ink-2);
+  }
+  .cmd-budget-input {
+    width: 112px;
+    border: none;
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .budget-presets {
+    display: inline-flex;
+    gap: 4px;
+  }
+  .mini-preset {
+    height: 26px;
+    padding: 0 8px;
+    border: 1px solid transparent;
+    border-radius: var(--r-sm);
+    background: transparent;
+    color: var(--ink-2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 140ms var(--ease), color 140ms var(--ease);
+  }
+  .mini-preset:hover { background: var(--bg-card); color: var(--ink); }
+  .mini-preset.active {
+    background: var(--rail);
+    color: var(--rail-ink);
+  }
+
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ochre);
+    flex-shrink: 0;
+  }
+  .status-dot.verified { background: var(--teal-data); }
+
+  /* Segmented Scenario Switcher (Echoing ONE WAY / ROUND TRIP / MULTI CITY) */
+  .scenario-segment {
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: var(--r-control);
+    padding: 4px;
+    gap: 4px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .seg-btn {
+    flex: 1 1 auto;
+    height: 32px;
+    padding: 0 10px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--ink-2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 140ms var(--ease), color 140ms var(--ease), transform 120ms var(--ease);
+  }
+  .seg-btn:hover { color: var(--ink); }
+  .seg-btn:active { transform: scale(0.98); }
+  .seg-btn.active {
+    background: var(--rail);
+    color: var(--rail-ink);
+  }
+
+  .cmd-select {
+    height: 40px;
+    padding: 0 12px;
+    background-color: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: var(--r-control);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--ink);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  /* Buttons (Consistent height 40px primary/secondary, AAA ochre primary) */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: var(--r-control);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-card);
+    color: var(--ink);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 140ms var(--ease), border-color 140ms var(--ease), color 140ms var(--ease), transform 120ms var(--ease);
+  }
+  .btn:hover { background: var(--bg-raised); }
+  .btn:active { transform: scale(0.98); }
+  .btn svg { width: 16px; height: 16px; color: currentColor; }
+
+  .btn-accent {
+    background: var(--ochre);
+    border-color: var(--ochre);
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .btn-accent:hover {
+    background: var(--ochre-hover);
+    border-color: var(--ochre-hover);
+  }
+  .btn-sm {
+    height: 32px;
+    padding: 0 12px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  /* ==================== VIEW CONTAINERS ==================== */
+  .view { display: none; flex-direction: column; gap: 20px; }
+  .view.active {
+    display: flex;
+    animation: viewFade 220ms var(--ease);
+  }
+  @keyframes viewFade {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ==================== VIEW 1: SIMULATOR & MAP (EXACT 2-COL SPLIT) ==================== */
+  .sim-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.32fr) minmax(380px, 0.96fr);
+    gap: 20px;
+    align-items: start;
+  }
+
+  /* Left Column: List Header + Notched Allocation Cards */
+  .list-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+  }
+  .list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .list-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .list-count {
+    color: var(--ink-muted);
+    font-weight: 500;
+  }
+  .list-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .ctl-white {
+    height: 36px;
+    padding: 0 12px;
+    border-radius: var(--r-control);
+    border: 1px solid var(--border);
+    background-color: var(--bg-card);
+    color: var(--ink);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.2;
+    box-shadow: var(--shadow-card);
+  }
+  select.ctl-white {
+    cursor: pointer;
+  }
+  .search-white {
+    width: 176px;
+    padding-left: 32px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%237B7266' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+  }
+
+  /* Signature Notched Ledger Card Stack (Reference Ticket Card Craft) */
+  .ledger-stack {
+    background: var(--bg-card);
+    border-radius: var(--r-card);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+  }
+  .ledger-row {
+    position: relative;
+    padding: 16px 20px;
+    border-bottom: 1px dashed rgba(31, 27, 22, 0.14);
+    cursor: pointer;
+    transition: background-color 140ms var(--ease);
+  }
+  .ledger-row:last-child { border-bottom: none; }
+  .ledger-row:hover { background: #FAF8F4; }
+  .ledger-row.selected {
+    background: #FBF6EC;
+  }
+  /* Semicircular side notches between cards */
+  .ledger-row:not(:last-child)::before,
+  .ledger-row:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    bottom: -7px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--bg-canvas);
+    border: 1px solid var(--border);
+    z-index: 2;
+  }
+  .ledger-row:not(:last-child)::before { left: -8px; }
+  .ledger-row:not(:last-child)::after { right: -8px; }
+
+  .row-grid {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1.35fr) minmax(0, 1fr) 136px;
+    align-items: center;
+    gap: 16px;
+  }
+  .rank-badge {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--bg-raised);
+    color: var(--ink);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .rank-badge.t1 { background: var(--maroon-soft); color: var(--maroon-data); }
+  .rank-badge.t2 { background: var(--ochre-soft); color: var(--ochre-text-light); }
+  .rank-badge.t3 { background: var(--teal-soft); color: var(--teal-data); }
+
+  .bgy-main-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .bgy-sub-meta {
+    font-size: 12px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+
+  .row-mid {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .row-bps {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .row-pkg {
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+
+  .row-right {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+  }
+  .row-peso {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .row-slots {
+    font-size: 11.5px;
+    color: var(--ink-muted);
+    margin-top: -4px;
+  }
+
+  /* Expandable inline detail drawer inside selected barangay card */
+  .row-drawer {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .drawer-pillars {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .dp-cell {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+  }
+  .dp-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--ink-2);
+  }
+  .dp-top strong { color: var(--ink); font-weight: 600; }
+  .dp-foot {
+    font-size: 11px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+  .drawer-notes {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+    color: var(--ink-2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .drawer-notes strong { color: var(--ink); font-weight: 500; }
+
+  .list-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 2px;
+    font-size: 12px;
+    color: var(--ink-muted);
+  }
+
+  /* ==================== RIGHT HERO DOCK: DEEP MAROON MAP & SLIDERS ==================== */
+  .dark-dock {
+    background: var(--rail);
+    color: var(--rail-ink);
+    border-radius: var(--r-card);
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: sticky;
+    top: 20px;
+    box-shadow: var(--shadow-card);
+  }
+  .dock-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .dock-kicker {
+    font-size: 11.5px;
+    color: var(--rail-muted);
+  }
+  .dock-place {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--rail-ink);
+    margin-top: 2px;
+  }
+  .dock-right-stat {
+    text-align: right;
+  }
+  .dock-bps-val {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ochre);
+    line-height: 1.1;
+  }
+
+  /* Map Canvas Inside Dark Dock */
+  .dock-map-wrap {
+    position: relative;
+    background: var(--rail-deep);
+    border: 1px solid var(--rail-border);
+    border-radius: 12px;
+    height: 320px;
+    overflow: hidden;
+  }
+  .map-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+  }
+  .map-svg:active { cursor: grabbing; }
+
+  .bgy-poly {
+    stroke: var(--rail-deep);
+    stroke-width: 1;
+    stroke-linejoin: round;
+    cursor: pointer;
+    transition: fill 200ms var(--ease), opacity 140ms var(--ease);
+  }
+  .bgy-poly:hover {
+    opacity: 0.9;
+    stroke: #FBF8F3;
+    stroke-width: 1.6;
+  }
+  .bgy-poly.selected {
+    stroke: #FBF8F3;
+    stroke-width: 2.2;
+  }
+  .bgy-lbl {
+    font-family: 'Poppins', sans-serif;
+    font-size: 7.5px;
+    font-weight: 500;
+    fill: #FBF8F3;
+    text-anchor: middle;
+    pointer-events: none;
+    paint-order: stroke;
+    stroke: rgba(74, 19, 24, 0.85);
+    stroke-width: 2.2px;
+  }
+  .bgy-lbl.on-light {
+    fill: #1F1B16;
+    stroke: rgba(251, 248, 243, 0.85);
+  }
+
+  .map-tools {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 4;
+  }
+  .map-tool-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--rail-border);
+    background: rgba(74, 19, 24, 0.88);
+    color: var(--rail-ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 140ms var(--ease), border-color 140ms var(--ease);
+  }
+  .map-tool-btn:hover {
+    background: var(--rail-raised);
+    border-color: var(--ochre);
+  }
+  .map-tool-btn svg { width: 14px; height: 14px; }
+
+  .map-sea-tag {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    font-size: 11px;
+    color: var(--rail-muted);
+    pointer-events: none;
+  }
+  .map-lbl-toggle {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--rail-ink-2);
+    background: rgba(74, 19, 24, 0.88);
+    border: 1px solid var(--rail-border);
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .map-lbl-toggle input { accent-color: var(--ochre); }
+
+  .map-legend-inline {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(74, 19, 24, 0.9);
+    border: 1px solid var(--rail-border);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    color: var(--rail-ink-2);
+  }
+  .leg-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    display: inline-block;
+    margin-right: 4px;
+  }
+
+  .map-tooltip {
+    position: absolute;
+    z-index: 20;
+    pointer-events: none;
+    background: #1F1B16;
+    color: #FBF8F3;
+    border: 1px solid rgba(251, 248, 243, 0.14);
+    border-radius: 10px;
+    padding: 10px 12px;
+    min-width: 212px;
+    max-width: 260px;
+    box-shadow: var(--shadow-float);
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 150ms var(--ease), transform 150ms var(--ease);
+  }
+  .map-tooltip.visible { opacity: 1; transform: translateY(0); }
+  .tt-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+  .tt-title { font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 600; }
+  .tt-tier { font-size: 11px; font-weight: 500; color: var(--ochre); }
+  .tt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 11.5px;
+    color: #D2C8BC;
+    margin-top: 2px;
+  }
+  .tt-row strong { color: #FBF8F3; font-weight: 500; text-align: right; }
+
+  /* Layer Switch Pills Inside Dark Dock (Echoing NON STOP / ONE STOP / MORE STOP) */
+  .dock-layer-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .dock-layer-btn {
+    flex: 1;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--rail-border);
+    background: transparent;
+    color: var(--rail-ink-2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 140ms var(--ease), color 140ms var(--ease), border-color 140ms var(--ease);
+  }
+  .dock-layer-btn:hover {
+    background: var(--rail-raised);
+    color: var(--rail-ink);
+  }
+  .dock-layer-btn.active {
+    background: var(--ochre);
+    border-color: var(--ochre);
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .pillar-subselect {
+    display: none;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+  .pillar-subselect.open { display: grid; }
+  .pillar-sub-btn {
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--rail-border);
+    background: var(--rail-deep);
+    color: var(--rail-muted);
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .pillar-sub-btn.active {
+    background: var(--rail-raised);
+    color: var(--ochre);
+    border-color: var(--ochre);
+  }
+
+  /* Sliders Inside Dark Dock (Echoing the Reference Ochre PRICE Slider) */
+  .dock-sliders {
+    border-top: 1px solid var(--rail-border);
+    padding-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .dock-sl-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: var(--rail-ink-2);
+  }
+  .dock-sl-head label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: var(--rail-muted);
+  }
+  .dock-sl-head input { accent-color: var(--ochre); }
+
+  /* Thin crisp allocation summary bar */
+  .alloc-bar {
+    display: flex;
+    height: 6px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--rail-deep);
+    gap: 2px;
+  }
+  .alloc-seg { height: 100%; border-radius: 2px; }
+
+  .sl-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .sl-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .sl-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--rail-ink);
+    font-weight: 500;
+  }
+  .sl-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .sl-vals {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .sl-chip {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--ochre);
+    color: var(--ink);
+    min-width: 40px;
+    text-align: center;
+  }
+  .sl-peso {
+    font-size: 12px;
+    color: var(--rail-ink);
+    min-width: 78px;
+    text-align: right;
+  }
+  .sl-hh {
+    font-size: 11px;
+    color: var(--rail-muted);
+    min-width: 52px;
+    text-align: right;
+  }
+
+  input[type="range"].dock-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px;
+    border-radius: 4px;
+    background: rgba(251, 248, 243, 0.2);
+    outline: none;
+    cursor: pointer;
+  }
+  input[type="range"].dock-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--ochre);
+    border: 2px solid var(--rail);
+    cursor: pointer;
+  }
+
+  /* ==================== VIEW 2: SCENARIO OUTCOMES ==================== */
+  .outcomes-stats {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr 1fr 1fr;
+    gap: 16px;
+  }
+  .stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r-card);
+    padding: 20px;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .stat-card.hero-stat {
+    background: var(--rail);
+    color: var(--rail-ink);
+    border-color: var(--rail);
+  }
+  .stat-label { font-size: 12.5px; color: var(--ink-muted); }
+  .hero-stat .stat-label { color: var(--rail-muted); }
+  .stat-figure {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-stat .stat-figure {
+    font-size: 36px;
+    letter-spacing: -0.02em;
+    color: var(--ochre);
+  }
+  .stat-compare { font-size: 12px; color: var(--ink-2); }
+  .hero-stat .stat-compare { color: var(--rail-ink-2); }
+
+  /* Asymmetric 2/3 Chart + 1/3 Ranked Reduction List (Unslop Pass 7) */
+  .outcomes-viz {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+  }
+  .surface-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r-card);
+    padding: 20px 24px;
+    box-shadow: var(--shadow-card);
+  }
+  .card-h {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .card-h h3 { font-size: 15px; font-weight: 600; color: var(--ink); }
+  .card-h span { font-size: 12px; color: var(--ink-muted); }
+
+  .reduction-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .red-item { display: flex; flex-direction: column; gap: 6px; }
+  .red-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .red-drop { color: var(--teal-data); font-weight: 600; }
+  .red-track {
+    height: 6px;
+    border-radius: 4px;
+    background: var(--bg-raised);
+    overflow: hidden;
+  }
+  .red-bar {
+    height: 100%;
+    border-radius: 4px;
+    background: var(--rail);
+  }
+  .red-meta { font-size: 11.5px; color: var(--ink-muted); }
+
+  /* ==================== TABLES ==================== */
+  .table-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r-card);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+  }
+  .table-scroll { overflow-x: auto; }
+  table.clean-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+  table.clean-table th {
+    background: var(--bg-raised);
+    color: var(--ink-2);
+    font-weight: 500;
+    font-size: 11.5px;
+    text-align: left;
+    padding: 10px 10px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  table.clean-table th.active-col {
+    color: var(--rail);
+    background: var(--ochre-soft);
+  }
+  table.clean-table td {
+    padding: 10px 10px;
+    border-bottom: 1px solid var(--border);
+    color: var(--ink-2);
+    vertical-align: middle;
+  }
+  table.clean-table tbody tr:last-child td { border-bottom: none; }
+  table.clean-table tbody tr.clickable { cursor: pointer; transition: background-color 140ms var(--ease); }
+  table.clean-table tbody tr.clickable:hover td { background: #FAF7F2; }
+  table.clean-table tbody tr.selected-row td { background: #FBF6EC; color: var(--ink); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .ctr { text-align: center; }
+
+  .quiet-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11.5px;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: var(--r-sm);
+    background: var(--bg-raised);
+    color: var(--ink-2);
+  }
+  .quiet-tag.t1 { background: var(--maroon-soft); color: var(--maroon-data); }
+  .quiet-tag.t2 { background: var(--ochre-soft); color: var(--ochre-text-light); }
+  .quiet-tag.t3 { background: var(--teal-soft); color: var(--teal-data); }
+
+  /* ==================== VIEW 4: DATA & CALIBRATION ==================== */
+  .cal-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .field-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .field label {
+    display: block;
+    font-size: 12px;
+    color: var(--ink-2);
+    margin-bottom: 6px;
+  }
+  .field input {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--r-control);
+    background: var(--bg-canvas);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .drop-zone {
+    border: 1.5px dashed var(--border-strong);
+    border-radius: 12px;
+    background: var(--bg-canvas);
+    padding: 24px;
+    text-align: center;
+    cursor: pointer;
+    margin: 16px 0;
+    transition: border-color 140ms var(--ease), background-color 140ms var(--ease);
+  }
+  .drop-zone:hover {
+    border-color: var(--rail);
+    background: var(--bg-raised);
+  }
+
+  .formula-strip {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+    color: var(--ink-2);
+  }
+  .formula-eq {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: var(--rail);
+  }
+
+  /* ==================== MODALS ==================== */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(31, 27, 22, 0.5);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r-card);
+    width: 100%;
+    max-width: 640px;
+    max-height: 86vh;
+    overflow-y: auto;
+    padding: 24px;
+    box-shadow: var(--shadow-float);
+  }
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .modal-close {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-raised);
+    color: var(--ink);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .export-pre {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    max-height: 360px;
+    overflow-y: auto;
+    color: var(--ink);
+  }
+
+  /* ==================== RESPONSIVE ==================== */
+  @media (max-width: 1180px) {
+    .sim-split { grid-template-columns: 1fr; }
+    .dark-dock { position: static; }
+    .outcomes-stats { grid-template-columns: repeat(2, 1fr); }
+    .outcomes-viz { grid-template-columns: 1fr; }
+    .cal-two-col { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 860px) {
+    body { padding: 0; background: var(--bg-canvas); }
+    .app-shell { grid-template-columns: 1fr; border-radius: 0; border: none; box-shadow: none; }
+    .sidebar { display: none; }
+    .mobile-bar { display: flex; }
+    .main-area { padding: 16px; }
+    .row-grid { grid-template-columns: 36px 1fr; }
+    .row-mid, .row-right { grid-column: 2; align-items: flex-start; text-align: left; }
+    .row-drawer { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- ==================== LEFT DEEP MAROON NAVIGATION RAIL ==================== -->
+  <aside class="sidebar" aria-label="Main navigation">
+    <div class="sidebar-inner">
+    <div>
+      <div class="sidebar-profile">
+        <div class="emblem-ring">
+          <div class="emblem-inner">
+            <img src="data:image/png;base64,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" alt="Project BAYANI Logo" width="48" height="48" style="width:48px; height:48px; object-fit:contain; display:block;" />
+          </div>
+        </div>
+        <div class="brand-name">Project BAYANI</div>
+        <div class="brand-meta">Ibajay, Aklan · 35 barangays</div>
+      </div>
+
+      <nav class="nav-group">
+        <button class="nav-item active" data-view="simulator" onclick="switchView('simulator')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+          <span>Simulator &amp; map</span>
+        </button>
+        <button class="nav-item" data-view="outcomes" onclick="switchView('outcomes')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span>Scenario outcomes</span>
+        </button>
+        <button class="nav-item" data-view="audit" onclick="switchView('audit')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          <span>Barangay audit</span>
+        </button>
+        <button class="nav-item" data-view="calibration" onclick="switchView('calibration')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          <span>Data &amp; calibration</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="sidebar-foot">
+      <div class="foot-label">
+        <span>Priority tiers</span>
+        <span class="tnum" style="color:var(--rail-muted);" id="sideFundedCount">10 funded</span>
+      </div>
+      <div class="tier-dots tnum">
+        <span class="tier-chip accent">T1 · 10</span>
+        <span class="tier-chip">T2 · 12</span>
+        <span class="tier-chip">T3 · 13</span>
+      </div>
+      <div class="sidebar-summary">
+        <div class="sum-row">
+          <span class="sum-lbl">Active budget</span>
+          <span class="sum-val" id="sideBudget">₱5,000,000</span>
+        </div>
+        <div class="sum-row">
+          <span class="sum-lbl">Slots funded</span>
+          <span class="sum-val" id="sideSlots">0 HH</span>
+        </div>
+        <div class="sum-row">
+          <span class="sum-lbl">Tier 1–2 share</span>
+          <span class="sum-val" id="sideT12Share">0.0%</span>
+        </div>
+        <div class="sum-row">
+          <span class="sum-lbl">vs uniform 1/35</span>
+          <span class="sum-val ochre" id="sideGain">+0.0%</span>
+        </div>
+        <div class="sum-foot tnum">12,595 households · 53,399 residents</div>
+      </div>
+    </div>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN FLUID CONTENT ==================== -->
+  <div class="main-area">
+
+    <!-- Mobile navigation fallback -->
+    <div class="mobile-bar">
+      <span class="brand-name">Project BAYANI</span>
+      <select class="ctl-white" onchange="switchView(this.value)" aria-label="Switch view">
+        <option value="simulator">Simulator &amp; map</option>
+        <option value="outcomes">Scenario outcomes</option>
+        <option value="audit">Barangay audit</option>
+        <option value="calibration">Data &amp; calibration</option>
+      </select>
+    </div>
+
+    <!-- TOP COMMAND BAR (PERSISTENT ACROSS VIEWS) -->
+    <header class="command-card">
+      <div class="cmd-row">
+        <div class="cmd-pill-box cmd-budget-group">
+          <div class="cmd-budget-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+            <span style="font-size:12px; font-weight:500; color:var(--ink-muted); margin-right:4px;">Budget</span>
+            <span>₱</span>
+            <input type="text" inputmode="numeric" id="budgetInput" class="cmd-budget-input" value="5,000,000" aria-label="Available municipal budget in pesos" />
+          </div>
+          <div class="budget-presets tnum">
+            <button class="mini-preset" data-budget="2000000">₱2M</button>
+            <button class="mini-preset active" data-budget="5000000">₱5M</button>
+            <button class="mini-preset" data-budget="10000000">₱10M</button>
+            <button class="mini-preset" data-budget="15000000">₱15M</button>
+          </div>
+        </div>
+
+        <div class="cmd-pill-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Ibajay, Aklan · CBMS Form 2</span>
+        </div>
+
+        <div class="cmd-pill-box" style="cursor:pointer;" onclick="switchView('calibration')" title="Open Data and calibration to import PSA CBMS CSV">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusText">Demo CBMS data</span>
+        </div>
+      </div>
+
+      <div class="cmd-row">
+        <div class="scenario-segment" role="group" aria-label="Budget scenario presets">
+          <button class="seg-btn active" id="btnScenA" onclick="applyPreset('A')">Scen. A · 40/30/20/10</button>
+          <button class="seg-btn" id="btnScenB" onclick="applyPreset('B')">Scen. B · 25/25/25/25</button>
+          <button class="seg-btn" id="btnScenC" onclick="applyPreset('C')">Youth + soc · 20/15/35/30</button>
+          <button class="seg-btn" id="btnScenCustom" onclick="focusSliders()" style="flex:0.65;">Custom</button>
+        </div>
+
+        <select id="allocModeSelect" class="cmd-select" aria-label="Targeting rule" onchange="setAllocMode(this.value)">
+          <option value="waterfall">Priority waterfall</option>
+          <option value="proportional">Proportional Tier 1–2</option>
+        </select>
+
+        <button class="btn btn-accent" onclick="openExportModal()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Export numbers</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== VIEW 1: SIMULATOR & MAP ==================== -->
+    <section id="view-simulator" class="view active">
+      <div class="sim-split">
+
+        <!-- LEFT: NOTCHED BARANGAY ALLOCATION LEDGER CARDS -->
+        <div class="list-col">
+          <div class="list-header">
+            <div class="list-title">Priority barangays <span class="list-count tnum" id="listCountLabel">(35)</span></div>
+            <div class="list-controls">
+              <input type="text" id="listSearch" class="ctl-white search-white" placeholder="Search barangay" aria-label="Search barangay" />
+              <select id="listTierFilter" class="ctl-white" aria-label="Filter by tier">
+                <option value="all">All tiers</option>
+                <option value="1">Tier 1 · Critical</option>
+                <option value="2">Tier 2 · High</option>
+                <option value="3">Tier 3 · Moderate</option>
+              </select>
+              <select id="listSort" class="ctl-white" aria-label="Sort barangays">
+                <option value="rank">Sort: BPS rank</option>
+                <option value="fundedSpent">Sort: Funded pesos</option>
+                <option value="fundedHH">Sort: Funded slots</option>
+                <option value="hh">Sort: Households</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="ledger-stack" id="ledgerStack"></div>
+
+          <div class="list-footer">
+            <span id="ledgerFooterInfo">Showing top priority barangays · Click any row to inspect details and locate on map</span>
+            <button class="btn btn-sm" id="toggleShowAllBtn" onclick="toggleShowAll()">Show all 35</button>
+          </div>
+        </div>
+
+        <!-- RIGHT HERO DOCK: DEEP MAROON IBAJAY MAP + WHAT-IF SLIDERS -->
+        <aside class="dark-dock" aria-label="Ibajay priority map and budget sliders">
+          <div class="dock-header">
+            <div>
+              <div class="dock-kicker" id="dockZoneMeta">Selected barangay · Upland</div>
+              <div class="dock-place" id="dockBgyName">Brgy. Yawan</div>
+            </div>
+            <div class="dock-right-stat tnum">
+              <div class="dock-kicker" id="dockTierRank">Tier 1 · Rank 1 of 35</div>
+              <div class="dock-bps-val" id="dockBpsVal">BPS 100.0</div>
+            </div>
+          </div>
+
+          <!-- REAL 35-BARANGAY IBAJAY CHOROPLETH MAP -->
+          <div class="dock-map-wrap" id="mapStage">
+            <div class="map-sea-tag">Sibuyan Sea</div>
+
+            <div class="map-tools">
+              <button class="map-tool-btn" id="zoomInBtn" title="Zoom in" aria-label="Zoom in">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <button class="map-tool-btn" id="zoomOutBtn" title="Zoom out" aria-label="Zoom out">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <button class="map-tool-btn" id="zoomResetBtn" title="Reset view" aria-label="Reset map zoom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </button>
+            </div>
+
+            <svg id="ibajayMap" class="map-svg" viewBox="0 0 480 743" preserveAspectRatio="xMidYMid meet">
+              <g id="mapViewport">
+                <g id="polygonsGroup"></g>
+                <g id="labelsGroup"></g>
+              </g>
+            </svg>
+
+            <label class="map-lbl-toggle">
+              <input type="checkbox" id="toggleLabels" checked />
+              <span>Labels</span>
+            </label>
+
+            <div class="map-legend-inline" id="mapLegend"></div>
+            <div class="map-tooltip" id="mapTooltip"></div>
+          </div>
+
+          <!-- Map Layer Switcher -->
+          <div class="dock-layer-bar" role="group" aria-label="Map layer">
+            <button class="dock-layer-btn active" data-layer="tiers" onclick="setMapLayer('tiers')">Priority tiers</button>
+            <button class="dock-layer-btn" data-layer="funded" onclick="setMapLayer('funded')">Funded reach</button>
+            <button class="dock-layer-btn" data-layer="pillar" onclick="setMapLayer('pillar')">By pillar</button>
+          </div>
+          <div class="pillar-subselect" id="pillarSubselect">
+            <button class="pillar-sub-btn active" data-p="liv" onclick="setPillarLayer('liv')">Livelihood</button>
+            <button class="pillar-sub-btn" data-p="san" onclick="setPillarLayer('san')">Sanitation</button>
+            <button class="pillar-sub-btn" data-p="edu" onclick="setPillarLayer('edu')">Youth</button>
+            <button class="pillar-sub-btn" data-p="soc" onclick="setPillarLayer('soc')">Soc. prot.</button>
+          </div>
+
+          <!-- Live What-If Budget Split Sliders -->
+          <div class="dock-sliders" id="dockSliders">
+            <div class="dock-sl-head">
+              <span style="font-weight:500; color:var(--rail-ink);">What-if sector split</span>
+              <label><input type="checkbox" id="lock100" checked /> Auto-balance 100%</label>
+            </div>
+
+            <div class="alloc-bar" aria-hidden="true">
+              <div class="alloc-seg" id="barLiv" style="flex:40; background:#D6A13C;"></div>
+              <div class="alloc-seg" id="barSan" style="flex:30; background:#5EA39E;"></div>
+              <div class="alloc-seg" id="barEdu" style="flex:20; background:#E6C78A;"></div>
+              <div class="alloc-seg" id="barSoc" style="flex:10; background:#B89A9D;"></div>
+            </div>
+
+            <div class="sl-item">
+              <div class="sl-top">
+                <span class="sl-label"><span class="sl-dot" style="background:#D6A13C;"></span>Livelihood</span>
+                <span class="sl-vals"><span class="sl-chip" id="pctLiv">40%</span><span class="sl-peso" id="pesoLiv">₱2,000,000</span><span class="sl-hh" id="hhLiv">166 HH</span></span>
+              </div>
+              <input type="range" class="dock-range" id="slLiv" min="0" max="100" value="40" aria-label="Livelihood percentage" />
+            </div>
+
+            <div class="sl-item">
+              <div class="sl-top">
+                <span class="sl-label"><span class="sl-dot" style="background:#5EA39E;"></span>Sanitation (WASH)</span>
+                <span class="sl-vals"><span class="sl-chip" id="pctSan">30%</span><span class="sl-peso" id="pesoSan">₱1,500,000</span><span class="sl-hh" id="hhSan">150 HH</span></span>
+              </div>
+              <input type="range" class="dock-range" id="slSan" min="0" max="100" value="30" aria-label="Sanitation percentage" />
+            </div>
+
+            <div class="sl-item">
+              <div class="sl-top">
+                <span class="sl-label"><span class="sl-dot" style="background:#E6C78A;"></span>Youth &amp; education</span>
+                <span class="sl-vals"><span class="sl-chip" id="pctEdu">20%</span><span class="sl-peso" id="pesoEdu">₱1,000,000</span><span class="sl-hh" id="hhEdu">166 HH</span></span>
+              </div>
+              <input type="range" class="dock-range" id="slEdu" min="0" max="100" value="20" aria-label="Youth and education percentage" />
+            </div>
+
+            <div class="sl-item">
+              <div class="sl-top">
+                <span class="sl-label"><span class="sl-dot" style="background:#B89A9D;"></span>Social protection</span>
+                <span class="sl-vals"><span class="sl-chip" id="pctSoc">10%</span><span class="sl-peso" id="pesoSoc">₱500,000</span><span class="sl-hh" id="hhSoc">200 HH</span></span>
+              </div>
+              <input type="range" class="dock-range" id="slSoc" min="0" max="100" value="10" aria-label="Social protection percentage" />
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: SCENARIO OUTCOMES ==================== -->
+    <section id="view-outcomes" class="view">
+      <div class="outcomes-stats">
+        <div class="stat-card hero-stat">
+          <div class="stat-label">Tier 1–2 efficiency vs uniform 1/35 split</div>
+          <div class="stat-figure" id="outEffPct">+0.0%</div>
+          <div class="stat-compare tnum" id="outEffCompare">0 extra high-need slots at ₱5,000,000</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Active household slots funded</div>
+          <div class="stat-figure" id="outTotalHH">0</div>
+          <div class="stat-compare tnum" id="outTotalSub">0% of Tier 1–2 unmet need</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Budget directed to Tier 1–2</div>
+          <div class="stat-figure" id="outFundShare">0%</div>
+          <div class="stat-compare tnum" id="outFundSub">vs 62.9% under uniform split</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Priority barangays funded</div>
+          <div class="stat-figure" id="outBgyCount">0</div>
+          <div class="stat-compare" id="outBgySub">of 35 barangays in Ibajay</div>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="clean-table">
+            <thead>
+              <tr>
+                <th style="width:22%;">Decision metric</th>
+                <th>Scenario A · Livelihood (40/30/20/10)</th>
+                <th>Scenario B · Balanced (25/25/25/25)</th>
+                <th class="active-col" id="outActiveHdr">Active split</th>
+                <th>Uniform 1/35 split</th>
+              </tr>
+            </thead>
+            <tbody id="outcomesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Asymmetric 2/3 Primary Comparison Chart + 1/3 Ranked Reduction List -->
+      <div class="outcomes-viz">
+        <div class="surface-card">
+          <div class="card-h">
+            <h3>Household slots funded by sector</h3>
+            <span>Active scenario (ochre) vs Scenario A, Scenario B and Uniform 1/35</span>
+          </div>
+          <div id="primaryReachSvg"></div>
+        </div>
+        <div class="surface-card">
+          <div class="card-h">
+            <h3>Municipal deficit drop</h3>
+            <span>Baseline to post-AIP</span>
+          </div>
+          <div class="reduction-list" id="reductionList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: 35-BARANGAY AUDIT TABLE ==================== -->
+    <section id="view-audit" class="view">
+      <div class="list-header">
+        <div class="list-title">35-barangay priority and allocation ledger</div>
+        <div class="list-controls">
+          <input type="text" id="auditSearch" class="ctl-white search-white" placeholder="Search barangay" aria-label="Search audit table" />
+          <select id="auditTier" class="ctl-white" aria-label="Filter audit tier">
+            <option value="all">All tiers</option>
+            <option value="1">Tier 1 · Critical</option>
+            <option value="2">Tier 2 · High</option>
+            <option value="3">Tier 3 · Moderate</option>
+          </select>
+          <select id="auditZone" class="ctl-white" aria-label="Filter audit zone">
+            <option value="all">All zones</option>
+            <option value="Coastal">Coastal</option>
+            <option value="Lowland">Lowland</option>
+            <option value="Upland">Upland</option>
+          </select>
+          <button class="btn btn-sm" onclick="downloadActiveCSV()">Download CSV</button>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="clean-table">
+            <thead>
+              <tr>
+                <th class="ctr">Rank</th>
+                <th>Barangay</th>
+                <th>Zone</th>
+                <th class="num">HH</th>
+                <th class="num">Livelihood</th>
+                <th class="num">Sanitation</th>
+                <th class="num">Youth/OSCY</th>
+                <th class="num">Soc. prot.</th>
+                <th class="num">BPS</th>
+                <th class="ctr">Tier</th>
+                <th>Matched intervention</th>
+                <th class="num">Funded (₱)</th>
+                <th class="num">Slots</th>
+              </tr>
+            </thead>
+            <tbody id="auditTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="formula-strip">
+        <span class="formula-eq tnum" id="formulaDisplay">BPS = 0.25 L + 0.25 W + 0.25 E + 0.25 S</span>
+        <span>Min-max normalized (0–100) · Capped per barangay at actual CBMS unmet-need households · PSA Form 2 aggregates only (RA 11315 &amp; RA 10173)</span>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: DATA & CALIBRATION ==================== -->
+    <section id="view-calibration" class="view">
+      <div class="cal-two-col">
+        <div class="surface-card">
+          <div class="card-h">
+            <h3>Unit costs and BPS weights</h3>
+            <button class="btn btn-sm" onclick="resetCalibration()">Reset defaults</button>
+          </div>
+          <p style="font-size:12.5px; color:var(--ink-2);">Verified government unit cost per assisted household (DSWD SLP, DOH WASH, LYDO/DepEd, MSWDO IDs &amp; social protection).</p>
+
+          <div class="field-grid">
+            <div class="field"><label for="costLiv">Livelihood unit cost (₱)</label><input type="number" id="costLiv" value="12000" min="500" step="500" /></div>
+            <div class="field"><label for="costSan">Sanitation unit cost (₱)</label><input type="number" id="costSan" value="10000" min="500" step="500" /></div>
+            <div class="field"><label for="costEdu">Youth &amp; education cost (₱)</label><input type="number" id="costEdu" value="6000" min="500" step="500" /></div>
+            <div class="field"><label for="costSoc">Social protection cost (₱)</label><input type="number" id="costSoc" value="2500" min="250" step="250" /></div>
+          </div>
+
+          <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--border);">
+            <div style="font-size:13px; font-weight:500; color:var(--ink);">Barangay Priority Score pillar weights</div>
+            <p style="font-size:12px; color:var(--ink-muted); margin-top:2px;">Default baseline is equal weighting (25 each). Weights auto-normalize to 1.00.</p>
+            <div class="field-grid">
+              <div class="field"><label for="wLiv">Livelihood weight (wL)</label><input type="number" id="wLiv" value="25" min="0" max="100" step="5" /></div>
+              <div class="field"><label for="wSan">Sanitation weight (wW)</label><input type="number" id="wSan" value="25" min="0" max="100" step="5" /></div>
+              <div class="field"><label for="wEdu">Youth weight (wE)</label><input type="number" id="wEdu" value="25" min="0" max="100" step="5" /></div>
+              <div class="field"><label for="wSoc">Social prot. weight (wS)</label><input type="number" id="wSoc" value="25" min="0" max="100" step="5" /></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="surface-card">
+          <div class="card-h">
+            <h3>PSA CBMS Form 2 dataset</h3>
+            <span id="calDataBadge" class="quiet-tag t2">Demo CBMS data</span>
+          </div>
+          <p style="font-size:12.5px; color:var(--ink-2);">
+            Import anonymized barangay-level aggregates from PSA Aklan (zero personally identifiable records). Required columns: <code>barangay, hh, liv_pct, san_pct, edu_pct, soc_pct</code>.
+          </p>
+
+          <label class="drop-zone" for="csvFileInput" style="display:block;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5B191F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:8px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <div style="font-weight:500; color:var(--ink);">Select anonymized PSA CBMS CSV file</div>
+            <div style="font-size:12px; color:var(--ink-muted); margin-top:4px;">Runs locally in your browser · No files leave your computer</div>
+            <input type="file" id="csvFileInput" accept=".csv,text/csv" style="display:none;" />
+          </label>
+
+          <div id="importFeedback" style="font-size:12.5px; min-height:20px; margin-bottom:12px;"></div>
+
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-accent btn-sm" onclick="downloadTemplateCSV()">Download 35-barangay CSV template</button>
+            <button class="btn btn-sm" onclick="resetDemoData()">Restore demo dataset</button>
+          </div>
+
+          <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--border); font-size:12px; color:var(--ink-muted); line-height:1.55;">
+            Team BAYANI · Raian Lee D. Vallejo &amp; Zinny Jane R. Catayoc · Aklan State University – Ibajay Campus · Adviser: Mr. Jess Masula · PSGC 0600406000
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<!-- ==================== EXPORT MODAL ==================== -->
+<div class="modal-backdrop" id="exportModal" onclick="if(event.target===this) closeModal('exportModal')">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <h3 style="font-size:16px;">Pitch deck and project brief numbers</h3>
+        <div style="font-size:12px; color:var(--ink-muted);">Copy exact computed figures into Slides 3, 4, 7 and Brief Tables 1–2</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('exportModal')" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <pre class="export-pre" id="exportText"></pre>
+    <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px;">
+      <button class="btn btn-sm" onclick="copyExportText()">Copy text</button>
+      <button class="btn btn-accent btn-sm" onclick="downloadExportTxt()">Download .txt</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== EDIT BARANGAY MODAL ==================== -->
+<div class="modal-backdrop" id="editBgyModal" onclick="if(event.target===this) closeModal('editBgyModal')">
+  <div class="modal-card" style="max-width:460px;">
+    <div class="modal-head">
+      <div>
+        <h3 style="font-size:16px;" id="editBgyTitle">Edit barangay rates</h3>
+        <div style="font-size:12px; color:var(--ink-muted);">Adjust household count or CBMS Form 2 percentages</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('editBgyModal')" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="field-grid" style="margin-top:0;">
+      <div class="field"><label for="edHH">Households</label><input type="number" id="edHH" min="1" /></div>
+      <div class="field"><label for="edLiv">Livelihood (%)</label><input type="number" id="edLiv" min="0" max="100" step="0.1" /></div>
+      <div class="field"><label for="edSan">Sanitation (%)</label><input type="number" id="edSan" min="0" max="100" step="0.1" /></div>
+      <div class="field"><label for="edEdu">Youth / OSCY (%)</label><input type="number" id="edEdu" min="0" max="100" step="0.1" /></div>
+      <div class="field"><label for="edSoc">Social protection (%)</label><input type="number" id="edSoc" min="0" max="100" step="0.1" /></div>
+    </div>
+    <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:20px;">
+      <button class="btn btn-sm" onclick="closeModal('editBgyModal')">Cancel</button>
+      <button class="btn btn-accent btn-sm" onclick="saveBarangayEdit()">Save changes</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const INITIAL_BARANGAYS = [{"id":"agbago","name":"Agbago","psgc":"0600406001","zone":"Coastal","area_km2":5,"pop2020":2114,"hh":509,"liv":26.8,"san":20.8,"edu":14.9,"soc":19.8,"oscyCause":"06 · Cost of schooling","idGap":"Unissued PWD IDs (B07)","path":"M218.6,52.7L212.7,54.2L204.8,53.0L172.0,52.4L142.9,48.6L142.9,51.2L160.1,54.0L155.9,56.8L155.8,61.9L146.5,65.9L150.4,69.0L156.6,76.4L157.5,81.7L161.1,86.7L159.2,91.1L161.4,98.0L169.3,103.3L171.0,107.8L168.4,112.9L170.1,120.5L177.7,133.2L176.8,137.6L183.6,138.4L190.9,143.5L193.8,143.6L202.4,148.5L206.7,148.0L210.6,138.9L220.6,139.4L222.6,134.2L226.9,133.6L222.3,115.1L226.1,114.6L227.7,110.4L225.1,107.7L226.5,96.9L224.0,96.3L219.9,91.5L219.9,88.1L225.6,78.2L227.0,73.5L225.0,64.9L218.6,52.7Z","cx":193.0,"cy":93.7,"svgArea":5410.0},{"id":"agdugayan","name":"Agdugayan","psgc":"0600406002","zone":"Lowland","area_km2":3,"pop2020":1385,"hh":333,"liv":28.9,"san":23.1,"edu":14.8,"soc":21.5,"oscyCause":"07 · Seasonal agricultural work","idGap":"Unenrolled PhilHealth and SLP gap","path":"M269.4,236.4L251.3,232.4L245.5,229.3L242.5,224.9L240.2,226.8L233.3,226.9L229.3,228.6L227.5,236.2L223.5,243.5L211.8,243.1L196.2,250.0L188.2,258.1L177.2,263.6L182.2,268.0L191.8,270.6L200.2,275.1L209.4,277.5L216.5,283.2L219.5,282.2L225.2,285.7L231.6,287.7L238.0,285.9L246.8,285.2L255.0,286.0L256.7,278.6L262.0,278.1L267.5,274.6L266.9,266.8L256.1,257.8L251.0,244.1L251.8,239.4L255.9,237.3L265.2,239.1L269.4,236.4Z","cx":229.1,"cy":260.2,"svgArea":3084.0},{"id":"antipolo","name":"Antipolo","psgc":"0600406003","zone":"Lowland","area_km2":6,"pop2020":819,"hh":197,"liv":30.5,"san":25.9,"edu":15.8,"soc":22.9,"oscyCause":"14 · Internet and ICT connectivity gap","idGap":"Unissued Solo Parent IDs (B11)","path":"M154.7,150.8L148.5,146.5L143.4,140.1L142.4,133.9L136.3,124.7L131.1,124.8L124.5,120.7L125.0,118.0L116.3,115.8L115.2,109.4L108.6,111.5L107.4,121.3L101.2,126.7L103.5,132.8L103.4,141.9L101.4,144.9L97.0,161.2L88.8,173.2L85.3,186.0L63.8,202.5L71.5,211.0L85.5,219.6L95.5,223.8L107.3,231.7L120.1,230.9L148.1,206.7L152.4,185.4L151.6,177.5L153.6,172.4L155.9,158.3L154.7,150.8Z","cx":117.1,"cy":178.2,"svgArea":6231.0},{"id":"aparicio","name":"Aparicio","psgc":"0600406004","zone":"Upland","area_km2":8,"pop2020":868,"hh":209,"liv":41.8,"san":36.1,"edu":21.4,"soc":32.6,"oscyCause":"06 · Financial cost of schooling","idGap":"Unenrolled 4Ps and Senior ID gap (B06/M05)","path":"M401.9,542.6L381.5,468.8L378.3,474.0L370.0,474.7L361.4,473.0L350.4,476.4L338.6,474.5L332.6,485.9L333.3,488.2L317.6,492.1L305.4,499.3L290.0,503.4L279.4,532.6L254.9,559.5L265.2,561.9L280.0,560.4L292.6,557.5L307.7,556.9L321.7,560.1L333.6,561.9L339.2,556.2L340.6,551.3L346.5,546.5L351.1,550.4L357.1,548.1L361.1,543.8L367.8,545.6L375.9,540.9L382.0,544.1L401.9,542.6Z","cx":336.5,"cy":521.0,"svgArea":7808.0},{"id":"aquino","name":"Aquino","psgc":"0600406005","zone":"Coastal","area_km2":9,"pop2020":3400,"hh":818,"liv":34.2,"san":27.8,"edu":17.9,"soc":25.4,"oscyCause":"06 · Cost of schooling (coastal HH)","idGap":"Unissued Solo Parent and Senior IDs","path":"M100.3,43.1L83.9,41.0L62.7,39.1L46.8,36.0L44.0,41.4L38.4,46.1L34.9,52.6L34.8,58.0L30.4,66.5L30.9,74.9L28.9,80.7L33.3,87.3L29.4,97.8L28.0,118.6L30.7,122.4L32.2,128.8L35.9,131.4L37.7,136.2L42.1,134.8L45.0,137.3L48.3,148.7L52.4,156.9L54.5,181.5L62.0,191.9L63.8,202.5L85.3,186.0L88.8,173.2L97.0,161.2L101.4,144.9L103.4,141.9L103.5,132.8L101.2,126.7L98.6,122.8L97.5,115.2L99.8,112.9L95.8,106.8L99.1,98.9L97.9,94.5L100.5,85.1L97.7,82.4L98.9,77.1L97.0,71.8L99.2,66.1L98.6,60.1L100.7,55.7L99.6,50.4L100.3,43.1Z","cx":67.5,"cy":108.3,"svgArea":8836.0},{"id":"aslum","name":"Aslum","psgc":"0600406006","zone":"Coastal","area_km2":0,"pop2020":1604,"hh":386,"liv":19.1,"san":14.6,"edu":10.2,"soc":14.4,"oscyCause":"06 · Financial cost","idGap":"Routine Senior and PWD registry update","path":"M243.9,50.6L234.2,50.7L220.6,53.1L218.6,52.7L225.0,64.9L230.5,62.6L233.2,64.7L239.4,64.8L244.1,57.1L243.9,50.6Z","cx":232.7,"cy":57.3,"svgArea":273.0},{"id":"bagacay","name":"Bagacay","psgc":"0600406007","zone":"Lowland","area_km2":0,"pop2020":1090,"hh":262,"liv":23.5,"san":18.4,"edu":12.4,"soc":17.6,"oscyCause":"07 · Youth livelihood transition","idGap":"Unissued Senior IDs (B06)","path":"M281.7,197.4L282.1,189.9L278.6,176.7L276.0,173.2L266.9,168.2L265.7,164.6L268.0,157.2L273.1,153.6L275.9,148.7L270.0,150.7L263.0,151.3L256.7,154.2L249.7,153.2L250.0,158.9L247.7,163.0L251.6,166.8L249.1,174.6L254.7,183.0L254.8,187.8L260.7,187.2L261.4,183.8L267.9,185.9L274.2,194.4L281.7,197.4Z","cx":264.3,"cy":172.7,"svgArea":854.0},{"id":"batuan","name":"Batuan","psgc":"0600406008","zone":"Lowland","area_km2":2,"pop2020":1228,"hh":296,"liv":25.4,"san":19.8,"edu":13.5,"soc":18.9,"oscyCause":"06 · Financial cost","idGap":"Unissued Solo Parent IDs (B11)","path":"M226.9,133.6L222.6,134.2L220.6,139.4L210.6,138.9L206.7,148.0L202.4,148.5L202.1,152.3L195.1,159.0L194.3,162.3L189.7,167.3L189.4,176.9L186.6,184.6L177.3,188.3L168.5,194.4L165.8,204.0L189.8,196.0L193.3,197.3L202.0,192.3L205.4,193.1L212.4,191.4L218.3,185.6L227.6,185.3L229.7,181.4L228.8,175.7L234.3,161.9L237.1,160.0L237.4,152.8L239.6,149.7L236.4,143.4L233.0,141.0L226.9,133.6Z","cx":209.2,"cy":169.2,"svgArea":2240.0},{"id":"buenavista","name":"Buenavista","psgc":"0600406009","zone":"Lowland","area_km2":2,"pop2020":540,"hh":130,"liv":22.8,"san":17.9,"edu":12.1,"soc":17.2,"oscyCause":"14 · ICT and internet gap (K01)","idGap":"Unissued Solo Parent IDs","path":"M334.7,119.4L324.6,116.1L318.9,120.0L306.2,113.9L300.5,117.8L295.7,116.8L282.1,124.1L284.1,131.4L288.6,136.0L293.5,138.8L292.0,142.5L291.9,150.6L293.8,156.3L291.7,159.8L293.6,164.2L300.9,171.0L306.0,170.8L309.7,167.4L318.5,170.4L320.0,165.2L324.4,161.0L327.2,147.8L332.5,140.8L334.3,129.9L334.7,119.4Z","cx":309.8,"cy":140.2,"svgArea":2028.0},{"id":"bugtongbato","name":"Bugtongbato","psgc":"0600406010","zone":"Coastal","area_km2":2,"pop2020":1708,"hh":411,"liv":36.9,"san":29.5,"edu":18.2,"soc":26.8,"oscyCause":"07 · Seasonal fishing and labor","idGap":"Fisherfolk unbanked and PhilHealth gap","path":"M438.6,145.8L449.1,105.1L452.0,91.6L444.2,92.2L440.6,96.2L430.6,101.9L430.3,104.9L422.9,108.5L402.2,113.5L394.4,113.5L377.2,111.6L379.2,116.7L384.3,127.8L391.0,127.5L393.6,133.0L398.5,137.8L413.3,136.2L414.8,139.8L424.1,146.0L431.8,144.4L438.6,145.8Z","cx":420.4,"cy":121.7,"svgArea":1995.0},{"id":"cabugao","name":"Cabugao","psgc":"0600406011","zone":"Upland","area_km2":4,"pop2020":266,"hh":64,"liv":38.4,"san":34.9,"edu":20.2,"soc":31.5,"oscyCause":"14 · Lack of internet or learning tools","idGap":"Unissued Solo Parent and Senior IDs","path":"M401.8,282.6L394.1,281.3L388.7,283.1L380.1,287.9L376.4,285.9L370.9,290.3L361.1,288.6L356.5,285.2L357.1,273.2L351.0,270.0L347.9,266.4L342.6,264.9L339.8,267.9L332.0,270.3L328.7,267.0L326.7,278.1L331.1,292.3L336.2,297.7L334.3,304.6L335.7,313.1L332.4,320.3L337.0,332.8L335.6,340.1L341.0,347.5L340.2,359.3L345.2,359.8L352.7,355.3L357.1,358.5L366.7,360.7L376.5,359.5L380.1,351.7L375.8,346.1L377.0,336.6L379.9,330.6L377.9,324.1L382.1,314.6L385.4,316.8L393.6,310.8L401.1,310.4L401.8,282.6Z","cx":360.4,"cy":312.6,"svgArea":4251.0},{"id":"capilijan","name":"Capilijan","psgc":"0600406012","zone":"Lowland","area_km2":0,"pop2020":1082,"hh":260,"liv":24.1,"san":18.9,"edu":12.8,"soc":18.1,"oscyCause":"06 · Financial cost","idGap":"Unenrolled informal earners","path":"M249.7,153.2L248.8,147.0L239.7,141.3L233.0,141.0L236.4,143.4L239.6,149.7L237.4,152.8L237.1,160.0L234.3,161.9L228.8,175.7L229.7,181.4L227.6,185.3L233.5,196.5L241.3,198.1L246.1,187.6L254.8,187.8L254.7,183.0L249.1,174.6L251.6,166.8L247.7,163.0L250.0,158.9L249.7,153.2Z","cx":241.0,"cy":172.4,"svgArea":890.0},{"id":"colongcolong","name":"Colongcolong","psgc":"0600406013","zone":"Coastal","area_km2":0,"pop2020":1139,"hh":274,"liv":21.2,"san":16.4,"edu":11.2,"soc":15.8,"oscyCause":"07 · Employment and TVET need","idGap":"Minor ID renewal backlog","path":"M306.1,80.9L295.0,70.2L271.4,56.7L269.9,57.8L273.3,69.4L271.5,75.2L269.0,75.7L270.7,85.4L281.2,88.1L288.0,84.9L291.6,85.4L297.1,90.3L305.0,85.2L306.1,80.9Z","cx":285.2,"cy":76.1,"svgArea":686.0},{"id":"laguinbanwa","name":"Laguinbanwa","psgc":"0600406014","zone":"Coastal","area_km2":1,"pop2020":3197,"hh":770,"liv":20.6,"san":15.8,"edu":11.8,"soc":15.4,"oscyCause":"06 · Financial cost (peri-urban)","idGap":"Unissued Solo Parent and Senior IDs","path":"M246.7,117.2L242.3,119.3L241.3,107.5L243.6,98.3L248.8,93.3L255.5,92.2L258.9,89.4L252.9,80.7L246.7,82.9L224.0,96.3L226.5,96.9L225.1,107.7L227.7,110.4L226.1,114.6L222.3,115.1L226.9,133.6L233.0,141.0L239.7,141.3L248.8,147.0L249.7,153.2L256.7,154.2L263.0,151.3L270.0,150.7L275.9,148.7L274.1,144.6L270.1,141.9L267.0,136.1L267.2,131.0L262.8,128.4L255.7,127.0L250.9,124.2L246.7,117.2Z","cx":244.7,"cy":122.1,"svgArea":1696.0},{"id":"mabusao","name":"Mabusao","psgc":"0600406015","zone":"Lowland","area_km2":3,"pop2020":711,"hh":171,"liv":29.8,"san":24.2,"edu":15.5,"soc":22.4,"oscyCause":"06 · Financial cost of schooling","idGap":"Uncovered seniors lacking SPISC","path":"M193.3,197.3L189.8,196.0L165.8,204.0L158.9,210.6L148.1,206.7L120.1,230.9L107.3,231.7L115.9,241.8L129.2,253.2L136.1,264.0L149.3,269.0L167.7,267.5L177.2,263.6L188.2,258.1L196.2,250.0L187.2,237.7L168.8,238.3L166.6,234.3L166.2,229.0L172.6,225.3L173.5,220.2L178.5,214.1L186.6,216.0L189.6,210.9L194.9,208.4L187.7,205.3L189.4,200.1L193.3,197.3Z","cx":156.0,"cy":236.9,"svgArea":3408.0},{"id":"malindog","name":"Malindog","psgc":"0600406016","zone":"Upland","area_km2":1,"pop2020":308,"hh":74,"liv":40.1,"san":37.8,"edu":20.9,"soc":34.4,"oscyCause":"01 · School accessibility (interior)","idGap":"Unissued PWD and Senior IDs (B06/B07)","path":"M338.6,474.5L339.8,471.5L333.0,467.7L329.0,456.8L323.0,456.1L317.6,453.6L300.9,455.9L290.7,464.2L292.6,496.1L290.0,503.4L305.4,499.3L317.6,492.1L333.3,488.2L332.6,485.9L338.6,474.5Z","cx":311.8,"cy":476.2,"svgArea":1661.0},{"id":"maloco","name":"Maloco","psgc":"0600406017","zone":"Lowland","area_km2":3,"pop2020":2593,"hh":624,"liv":28.2,"san":21.9,"edu":15.6,"soc":21.0,"oscyCause":"06 · Financial cost (large barangay)","idGap":"Unissued Senior and Solo Parent IDs","path":"M227.6,185.3L218.3,185.6L212.4,191.4L205.4,193.1L202.0,192.3L193.3,197.3L189.4,200.1L187.7,205.3L194.9,208.4L189.6,210.9L186.6,216.0L178.5,214.1L173.5,220.2L172.6,225.3L166.2,229.0L166.6,234.3L168.8,238.3L187.2,237.7L196.2,250.0L211.8,243.1L223.5,243.5L227.5,236.2L229.3,228.6L233.3,226.9L240.2,226.8L242.5,224.9L239.0,218.6L241.4,203.7L241.3,198.1L233.5,196.5L227.6,185.3Z","cx":208.3,"cy":218.3,"svgArea":2902.0},{"id":"mina_a","name":"Mina-a","psgc":"0600406018","zone":"Upland","area_km2":19,"pop2020":708,"hh":170,"liv":43.5,"san":39.4,"edu":22.8,"soc":35.2,"oscyCause":"01 · School accessibility and terrain","idGap":"Unissued Senior and Solo Parent IDs (B06/B11)","path":"M401.9,542.6L382.0,544.1L375.9,540.9L367.8,545.6L361.1,543.8L357.1,548.1L351.1,550.4L346.5,546.5L340.6,551.3L339.2,556.2L333.6,561.9L321.7,560.1L307.7,556.9L292.6,557.5L280.0,560.4L265.2,561.9L254.9,559.5L248.2,566.9L245.7,571.2L245.8,575.6L196.4,634.4L194.9,640.1L212.3,644.1L243.3,638.7L262.4,637.9L277.6,638.1L290.9,636.5L306.2,642.6L318.6,646.9L331.3,653.3L344.7,656.9L361.2,664.4L370.6,665.6L376.7,665.0L383.7,662.5L392.2,661.4L404.8,664.7L423.2,663.5L428.7,657.7L429.8,648.5L434.5,643.4L435.7,638.8L434.9,632.6L429.8,622.7L428.9,615.7L417.5,605.8L415.6,599.7L416.6,595.0L420.7,590.2L411.0,577.5L401.9,542.6Z","cx":331.5,"cy":606.4,"svgArea":19009.0},{"id":"monlaque","name":"Monlaque","psgc":"0600406019","zone":"Upland","area_km2":6,"pop2020":741,"hh":178,"liv":37.6,"san":33.2,"edu":18.8,"soc":29.7,"oscyCause":"06 · Cost and seasonal farm work","idGap":"Unenrolled SocPen and PhilHealth (M01/M05)","path":"M384.8,437.4L380.6,434.6L372.6,431.9L367.9,427.3L363.5,427.1L357.7,421.1L355.3,413.2L351.4,411.5L346.8,403.8L345.6,399.1L334.1,384.2L310.7,392.9L305.8,397.9L305.7,404.0L285.2,412.7L288.6,426.7L285.7,446.4L275.6,471.6L290.7,464.2L300.9,455.9L317.6,453.6L323.0,456.1L329.0,456.8L333.0,467.7L339.8,471.5L338.6,474.5L350.4,476.4L361.4,473.0L370.0,474.7L378.3,474.0L381.5,468.8L382.9,457.2L383.5,445.1L384.8,437.4Z","cx":332.3,"cy":435.2,"svgArea":5824.0},{"id":"naile","name":"Naile","psgc":"0600406020","zone":"Lowland","area_km2":7,"pop2020":2705,"hh":651,"liv":31.2,"san":24.8,"edu":16.9,"soc":23.2,"oscyCause":"07 · Farm and informal youth labor","idGap":"Unissued Senior and PWD IDs (B06/B07)","path":"M326.7,245.1L320.9,244.8L316.2,247.3L310.9,246.5L308.6,243.0L300.4,245.5L291.7,239.2L271.4,238.9L269.4,236.4L265.2,239.1L255.9,237.3L251.8,239.4L251.0,244.1L256.1,257.8L266.9,266.8L267.5,274.6L262.0,278.1L256.7,278.6L255.0,286.0L246.8,285.2L238.0,285.9L231.6,287.7L228.3,294.5L228.8,305.9L230.7,312.3L230.4,318.3L228.0,322.1L236.2,334.8L245.9,338.9L254.1,332.7L263.5,330.2L282.2,327.3L296.0,327.1L296.8,322.1L309.3,316.7L311.6,319.3L315.2,313.6L317.9,313.8L323.5,319.5L332.4,320.3L335.7,313.1L334.3,304.6L336.2,297.7L331.1,292.3L326.7,278.1L328.7,267.0L329.2,251.4L326.7,245.1Z","cx":283.3,"cy":288.3,"svgArea":7313.0},{"id":"naisud","name":"Naisud","psgc":"0600406021","zone":"Coastal","area_km2":5,"pop2020":3293,"hh":793,"liv":31.8,"san":25.4,"edu":17.2,"soc":24.1,"oscyCause":"06 · Financial cost and large youth share","idGap":"Unissued Senior and PWD IDs (B06/B07)","path":"M342.2,101.2L344.5,104.5L343.8,109.7L334.7,119.4L334.3,129.9L332.5,140.8L327.2,147.8L324.4,161.0L320.0,165.2L318.5,170.4L321.3,176.8L322.1,186.6L325.1,187.3L327.9,194.9L331.5,198.7L335.7,199.1L337.4,192.0L342.8,190.7L343.6,181.7L350.8,176.8L355.9,174.9L356.9,167.9L361.5,165.6L364.6,161.5L370.4,161.9L371.8,164.8L384.0,167.2L391.5,164.4L396.5,166.1L400.1,169.7L414.9,168.9L419.7,162.4L425.6,162.9L429.9,165.4L435.6,165.9L438.6,145.8L431.8,144.4L424.1,146.0L414.8,139.8L413.3,136.2L398.5,137.8L393.6,133.0L391.0,127.5L384.3,127.8L379.2,116.7L366.9,113.2L361.7,107.7L342.2,101.2Z","cx":367.9,"cy":148.7,"svgArea":5150.0},{"id":"naligusan","name":"Naligusan","psgc":"0600406022","zone":"Lowland","area_km2":1,"pop2020":884,"hh":213,"liv":29.4,"san":23.8,"edu":15.1,"soc":21.8,"oscyCause":"06 · High school transport cost","idGap":"Unissued PWD and Senior IDs","path":"M326.7,245.1L330.0,239.4L327.8,233.8L328.4,229.1L331.4,225.2L330.7,211.9L325.2,215.0L316.5,216.2L309.4,213.9L287.0,214.1L261.0,212.3L260.4,219.1L266.7,223.2L271.7,231.1L269.4,236.4L271.4,238.9L291.7,239.2L300.4,245.5L308.6,243.0L310.9,246.5L316.2,247.3L320.9,244.8L326.7,245.1Z","cx":299.4,"cy":227.8,"svgArea":1783.0},{"id":"ondoy","name":"Ondoy","psgc":"0600406023","zone":"Coastal","area_km2":1,"pop2020":2674,"hh":644,"liv":33.4,"san":26.5,"edu":16.8,"soc":24.8,"oscyCause":"07 · Seasonal work and family support","idGap":"Uncovered informal earners (M01/M05)","path":"M131.5,46.9L100.3,43.1L99.6,50.4L100.7,55.7L98.6,60.1L99.2,66.1L97.0,71.8L98.9,77.1L97.7,82.4L100.5,85.1L97.9,94.5L99.1,98.9L95.8,106.8L99.8,112.9L97.5,115.2L98.6,122.8L101.2,126.7L107.4,121.3L108.6,111.5L115.2,109.4L117.7,106.7L121.3,96.6L120.3,86.7L123.2,82.6L122.7,79.0L131.2,70.8L130.0,63.3L132.8,52.4L131.5,46.9Z","cx":111.8,"cy":77.5,"svgArea":1883.0},{"id":"poblacion","name":"Poblacion","psgc":"0600406024","zone":"Coastal","area_km2":1,"pop2020":3041,"hh":732,"liv":16.4,"san":11.8,"edu":9.4,"soc":12.6,"oscyCause":"07 · TVET and youth job matching","idGap":"Routine ID and registry maintenance","path":"M262.2,61.3L258.9,58.2L259.0,51.7L255.6,49.3L251.0,50.7L243.9,50.6L244.1,57.1L239.4,64.8L233.2,64.7L230.5,62.6L225.0,64.9L227.0,73.5L225.6,78.2L219.9,88.1L219.9,91.5L224.0,96.3L246.7,82.9L252.9,80.7L252.0,74.5L256.1,72.8L262.5,72.7L262.2,61.3Z","cx":241.7,"cy":72.1,"svgArea":1010.0},{"id":"polo","name":"Polo","psgc":"0600406025","zone":"Coastal","area_km2":0,"pop2020":1303,"hh":314,"liv":19.8,"san":15.1,"edu":10.6,"soc":14.9,"oscyCause":"07 · Youth TVET upskilling","idGap":"PhilHealth enrollment refresh","path":"M269.0,75.7L264.4,61.3L262.2,61.3L262.5,72.7L256.1,72.8L252.0,74.5L252.9,80.7L258.9,89.4L255.5,92.2L248.8,93.3L243.6,98.3L241.3,107.5L242.3,119.3L246.7,117.2L246.9,114.0L255.1,99.5L264.6,95.0L270.7,85.4L269.0,75.7Z","cx":250.1,"cy":107.7,"svgArea":587.0},{"id":"regador","name":"Regador","psgc":"0600406026","zone":"Lowland","area_km2":10,"pop2020":2246,"hh":541,"liv":32.6,"san":26.9,"edu":16.4,"soc":23.6,"oscyCause":"06 · Cost of schooling (agri HH)","idGap":"Unenrolled SocPen and AICS gap","path":"M435.6,165.9L429.9,165.4L425.6,162.9L419.7,162.4L414.9,168.9L400.1,169.7L396.5,166.1L391.5,164.4L384.0,167.2L371.8,164.8L370.4,161.9L364.6,161.5L361.5,165.6L356.9,167.9L355.9,174.9L350.8,176.8L343.6,181.7L342.8,190.7L337.4,192.0L335.7,199.1L332.8,203.5L330.7,211.9L331.4,225.2L328.4,229.1L327.8,233.8L330.0,239.4L326.7,245.1L329.2,251.4L328.7,267.0L332.0,270.3L339.8,267.9L342.6,264.9L347.9,266.4L351.0,270.0L357.1,273.2L356.5,285.2L361.1,288.6L370.9,290.3L376.4,285.9L380.1,287.9L388.7,283.1L394.1,281.3L401.8,282.6L413.6,235.8L433.2,189.4L435.6,165.9Z","cx":378.4,"cy":221.5,"svgArea":9664.0},{"id":"rivera","name":"Rivera","psgc":"0600406027","zone":"Upland","area_km2":4,"pop2020":205,"hh":49,"liv":39.2,"san":38.5,"edu":19.6,"soc":33.8,"oscyCause":"01 · Distance to secondary school","idGap":"Unissued Senior and PWD IDs (B06/B07)","path":"M384.8,437.4L389.5,406.7L395.9,376.0L398.9,347.5L400.8,324.6L401.1,310.4L393.6,310.8L385.4,316.8L382.1,314.6L377.9,324.1L379.9,330.6L377.0,336.6L375.8,346.1L380.1,351.7L376.5,359.5L366.7,360.7L357.1,358.5L352.7,355.3L345.2,359.8L340.2,359.3L332.7,363.5L332.5,373.2L334.1,384.2L345.6,399.1L346.8,403.8L351.4,411.5L355.3,413.2L357.7,421.1L363.5,427.1L367.9,427.3L372.6,431.9L380.6,434.6L384.8,437.4Z","cx":372.1,"cy":377.5,"svgArea":4437.0},{"id":"rizal","name":"Rizal","psgc":"0600406028","zone":"Lowland","area_km2":3,"pop2020":1445,"hh":348,"liv":26.1,"san":20.2,"edu":13.8,"soc":19.4,"oscyCause":"14 · Digital device and internet gap","idGap":"Unenrolled seniors (M05B)","path":"M318.5,170.4L309.7,167.4L306.0,170.8L300.9,171.0L293.6,164.2L291.7,159.8L293.8,156.3L291.9,150.6L292.0,142.5L293.5,138.8L288.6,136.0L283.1,142.5L280.0,141.8L274.1,144.6L275.9,148.7L273.1,153.6L268.0,157.2L265.7,164.6L266.9,168.2L276.0,173.2L278.6,176.7L282.1,189.9L281.7,197.4L279.0,199.5L268.7,201.0L263.0,207.6L261.0,212.3L287.0,214.1L309.4,213.9L316.5,216.2L325.2,215.0L330.7,211.9L332.8,203.5L335.7,199.1L331.5,198.7L327.9,194.9L325.1,187.3L322.1,186.6L321.3,176.8L318.5,170.4Z","cx":296.7,"cy":185.9,"svgArea":2957.0},{"id":"san_isidro","name":"San Isidro","psgc":"0600406029","zone":"Lowland","area_km2":1,"pop2020":1939,"hh":467,"liv":21.9,"san":16.8,"edu":11.6,"soc":16.2,"oscyCause":"06 · Financial cost","idGap":"Unissued PWD IDs (B07)","path":"M342.2,101.2L328.8,94.8L316.1,87.5L306.1,80.9L305.0,85.2L297.1,90.3L291.6,85.4L287.8,94.2L286.8,100.1L281.3,104.6L282.4,108.1L279.8,115.0L282.1,124.1L295.7,116.8L300.5,117.8L306.2,113.9L318.9,120.0L324.6,116.1L334.7,119.4L343.8,109.7L344.5,104.5L342.2,101.2Z","cx":310.3,"cy":104.2,"svgArea":1611.0},{"id":"san_jose","name":"San Jose","psgc":"0600406030","zone":"Upland","area_km2":5,"pop2020":2156,"hh":519,"liv":35.8,"san":30.6,"edu":19.4,"soc":28.5,"oscyCause":"07 · Youth employment and farm work","idGap":"Unissued PWD and Senior IDs (B06/B07)","path":"M332.4,320.3L323.5,319.5L317.9,313.8L315.2,313.6L311.6,319.3L309.3,316.7L296.8,322.1L296.0,327.1L282.2,327.3L263.5,330.2L254.1,332.7L245.9,338.9L253.9,357.6L275.3,371.8L275.6,388.2L285.2,412.7L305.7,404.0L305.8,397.9L310.7,392.9L334.1,384.2L332.5,373.2L332.7,363.5L340.2,359.3L341.0,347.5L335.6,340.1L337.0,332.8L332.4,320.3Z","cx":298.5,"cy":357.9,"svgArea":5441.0},{"id":"sta_cruz","name":"Sta. Cruz","psgc":"0600406031","zone":"Upland","area_km2":2,"pop2020":1170,"hh":282,"liv":34.5,"san":31.8,"edu":17.5,"soc":27.9,"oscyCause":"01 · Upland access and transport (H01)","idGap":"Unissued Senior and Solo Parent IDs","path":"M202.4,148.5L193.8,143.6L190.9,143.5L183.6,138.4L176.8,137.6L174.4,142.2L169.4,142.0L162.8,144.3L154.7,150.8L155.9,158.3L153.6,172.4L151.6,177.5L152.4,185.4L148.1,206.7L158.9,210.6L165.8,204.0L168.5,194.4L177.3,188.3L186.6,184.6L189.4,176.9L189.7,167.3L194.3,162.3L195.1,159.0L202.1,152.3L202.4,148.5Z","cx":171.7,"cy":169.7,"svgArea":2148.0},{"id":"tagbaya","name":"Tagbaya","psgc":"0600406032","zone":"Coastal","area_km2":3,"pop2020":1668,"hh":401,"liv":27.6,"san":22.4,"edu":14.4,"soc":20.5,"oscyCause":"07 · Coastal informal livelihood","idGap":"Uncovered vulnerable households (M05)","path":"M142.9,48.6L131.5,46.9L132.8,52.4L130.0,63.3L131.2,70.8L122.7,79.0L123.2,82.6L120.3,86.7L121.3,96.6L117.7,106.7L115.2,109.4L116.3,115.8L125.0,118.0L124.5,120.7L131.1,124.8L136.3,124.7L142.4,133.9L143.4,140.1L148.5,146.5L154.7,150.8L162.8,144.3L169.4,142.0L174.4,142.2L176.8,137.6L177.7,133.2L170.1,120.5L168.4,112.9L171.0,107.8L169.3,103.3L161.4,98.0L159.2,91.1L161.1,86.7L157.5,81.7L156.6,76.4L150.4,69.0L146.5,65.9L155.8,61.9L155.9,56.8L160.1,54.0L142.9,51.2L142.9,48.6Z","cx":145.8,"cy":101.9,"svgArea":3430.0},{"id":"tul_ang","name":"Tul-ang","psgc":"0600406033","zone":"Coastal","area_km2":1,"pop2020":913,"hh":220,"liv":23.2,"san":18.6,"edu":11.9,"soc":16.8,"oscyCause":"06 · Financial cost (coastal)","idGap":"Fisherfolk social insurance gap","path":"M291.6,85.4L288.0,84.9L281.2,88.1L270.7,85.4L264.6,95.0L255.1,99.5L246.9,114.0L246.7,117.2L250.9,124.2L255.7,127.0L262.8,128.4L267.2,131.0L267.0,136.1L270.1,141.9L274.1,144.6L280.0,141.8L283.1,142.5L288.6,136.0L284.1,131.4L282.1,124.1L279.8,115.0L282.4,108.1L281.3,104.6L286.8,100.1L287.8,94.2L291.6,85.4Z","cx":270.2,"cy":113.3,"svgArea":1481.0},{"id":"unat","name":"Unat","psgc":"0600406034","zone":"Lowland","area_km2":1,"pop2020":895,"hh":215,"liv":24.9,"san":20.5,"edu":13.2,"soc":18.5,"oscyCause":"01 · Rural feeder-road access","idGap":"Uncovered PWD and Senior IDs","path":"M281.7,197.4L274.2,194.4L267.9,185.9L261.4,183.8L260.7,187.2L254.8,187.8L246.1,187.6L241.3,198.1L241.4,203.7L239.0,218.6L242.5,224.9L245.5,229.3L251.3,232.4L269.4,236.4L271.7,231.1L266.7,223.2L260.4,219.1L261.0,212.3L263.0,207.6L268.7,201.0L279.0,199.5L281.7,197.4Z","cx":256.0,"cy":209.2,"svgArea":1210.0},{"id":"yawan","name":"Yawan","psgc":"0600406035","zone":"Upland","area_km2":14,"pop2020":291,"hh":70,"liv":46.2,"san":42.8,"edu":24.5,"soc":38.0,"oscyCause":"01 · School accessibility (upland distance)","idGap":"Unissued Senior and PWD IDs (B06/B07)","path":"M423.2,663.5L404.8,664.7L392.2,661.4L383.7,662.5L376.7,665.0L370.6,665.6L361.2,664.4L344.7,656.9L331.3,653.3L318.6,646.9L306.2,642.6L290.9,636.5L277.6,638.1L262.4,637.9L243.3,638.7L212.3,644.1L194.9,640.1L186.8,671.2L188.1,687.0L193.6,699.3L206.0,704.6L224.4,709.5L246.8,707.4L264.5,708.8L275.7,711.1L289.8,717.7L308.1,719.1L326.5,718.6L348.0,713.0L370.5,712.3L389.4,707.6L402.4,699.5L418.2,693.9L423.8,681.3L422.2,671.5L423.2,663.5Z","cx":295.2,"cy":679.0,"svgArea":14037.0}];
+
+const STATE = {
+  barangays: JSON.parse(JSON.stringify(INITIAL_BARANGAYS)),
+  isVerifiedData: false,
+  activeView: 'simulator',
+  budget: 5000000,
+  split: { liv: 40, san: 30, edu: 20, soc: 10 },
+  activePreset: 'A',
+  allocMode: 'waterfall',
+  costs: { liv: 12000, san: 10000, edu: 6000, soc: 2500 },
+  weights: { liv: 25, san: 25, edu: 25, soc: 25 },
+  mapLayer: 'tiers',      // 'tiers' | 'funded' | 'pillar'
+  pillarLayer: 'liv',     // 'liv' | 'san' | 'edu' | 'soc'
+  selectedId: null,
+  showAllCards: false,
+  showLabels: true,
+  zoom: 1, panX: 0, panY: 0,
+  listSearch: '', listTier: 'all', listSort: 'rank',
+  auditSearch: '', auditTier: 'all', auditZone: 'all',
+};
+
+const PILLARS = [
+  { key: 'liv', label: 'Livelihood', short: 'Livelihood', codes: 'E01–E18 · FIES' },
+  { key: 'san', label: 'Sanitation (WASH)', short: 'Sanitation', codes: 'N01–N12' },
+  { key: 'edu', label: 'Youth & education', short: 'Youth/OSCY', codes: 'D01–D08' },
+  { key: 'soc', label: 'Social protection', short: 'Soc. prot.', codes: 'B05–M06' },
+];
+
+const fmtInt = n => Math.round(n).toLocaleString('en-US');
+const fmtPeso = n => '₱' + Math.round(n).toLocaleString('en-US');
+const fmtPct = n => Number(n).toFixed(1) + '%';
+
+function lerpHex(c1, c2, t) {
+  t = Math.max(0, Math.min(1, t));
+  const a = parseInt(c1.slice(1), 16), b = parseInt(c2.slice(1), 16);
+  const r = Math.round(((a >> 16) & 255) + (((b >> 16) & 255) - ((a >> 16) & 255)) * t);
+  const g = Math.round(((a >> 8) & 255) + (((b >> 8) & 255) - ((a >> 8) & 255)) * t);
+  const bl = Math.round((a & 255) + ((b & 255) - (a & 255)) * t);
+  return `rgb(${r},${g},${bl})`;
+}
+
+function computeScores(barangays, rawWeights) {
+  const wSum = (rawWeights.liv + rawWeights.san + rawWeights.edu + rawWeights.soc) || 100;
+  const w = {
+    liv: rawWeights.liv / wSum, san: rawWeights.san / wSum,
+    edu: rawWeights.edu / wSum, soc: rawWeights.soc / wSum,
+  };
+  const mins = {}, maxs = {};
+  for (const p of ['liv','san','edu','soc']) {
+    const vals = barangays.map(b => b[p]);
+    mins[p] = Math.min(...vals); maxs[p] = Math.max(...vals);
+  }
+  const enriched = barangays.map(b => {
+    const norm = {}, unmet = {};
+    for (const p of ['liv','san','edu','soc']) {
+      const span = maxs[p] - mins[p];
+      norm[p] = span > 0 ? ((b[p] - mins[p]) / span) * 100 : 50;
+      unmet[p] = Math.round(b.hh * (b[p] / 100));
+    }
+    const bps = w.liv * norm.liv + w.san * norm.san + w.edu * norm.edu + w.soc * norm.soc;
+    const rankedP = PILLARS.map(p => ({ ...p, score: norm[p.key] })).sort((a, c) => c.score - a.score);
+    const matched = (rankedP[1].score >= 52 && (rankedP[0].score - rankedP[1].score) < 24)
+      ? `${rankedP[0].short} + ${rankedP[1].short}`
+      : rankedP[0].label;
+    return { ...b, norm, unmet, bps: +bps.toFixed(1), matchedPackage: matched };
+  });
+  enriched.sort((a, b) => (b.bps - a.bps) || ((b.unmet.liv+b.unmet.san+b.unmet.edu+b.unmet.soc) - (a.unmet.liv+a.unmet.san+a.unmet.edu+a.unmet.soc)));
+  enriched.forEach((b, i) => {
+    b.rank = i + 1;
+    b.tier = b.rank <= 10 ? 1 : (b.rank <= 22 ? 2 : 3);
+    b.tierLabel = b.tier === 1 ? 'Tier 1 · Critical' : (b.tier === 2 ? 'Tier 2 · High' : 'Tier 3 · Moderate');
+  });
+  return { list: enriched, w };
+}
+
+function runSimulation(scoredList, budget, splitPct, costs, mode) {
+  const sumPct = (splitPct.liv + splitPct.san + splitPct.edu + splitPct.soc) || 100;
+  const split = {
+    liv: splitPct.liv / sumPct, san: splitPct.san / sumPct,
+    edu: splitPct.edu / sumPct, soc: splitPct.soc / sumPct,
+  };
+  const byId = {};
+  scoredList.forEach(b => {
+    byId[b.id] = {
+      id: b.id, name: b.name, rank: b.rank, tier: b.tier,
+      reached: { liv:0, san:0, edu:0, soc:0 },
+      spent: { liv:0, san:0, edu:0, soc:0 },
+      totalReached: 0, totalSpent: 0,
+      unmetTotal: b.unmet.liv + b.unmet.san + b.unmet.edu + b.unmet.soc,
+      coveragePct: 0,
+    };
+  });
+  const sectorSummary = {};
+
+  for (const p of ['liv','san','edu','soc']) {
+    const secBudget = budget * split[p];
+    const unitCost = Math.max(100, costs[p]);
+    let slotsLeft = Math.floor(secBudget / unitCost);
+
+    if (mode === 'uniform') {
+      const perSlots = Math.floor((secBudget / scoredList.length) / unitCost);
+      scoredList.forEach(b => {
+        const give = Math.min(perSlots, b.unmet[p]);
+        byId[b.id].reached[p] = give;
+        byId[b.id].spent[p] = give * unitCost;
+      });
+    } else if (mode === 'waterfall') {
+      const ordered = [...scoredList].sort((a, b) =>
+        (a.tier !== b.tier) ? (a.tier - b.tier) : ((b.norm[p]*0.6 + b.bps*0.4) - (a.norm[p]*0.6 + a.bps*0.4))
+      );
+      for (const b of ordered) {
+        if (slotsLeft <= 0) break;
+        const give = Math.min(slotsLeft, b.unmet[p]);
+        byId[b.id].reached[p] = give;
+        byId[b.id].spent[p] = give * unitCost;
+        slotsLeft -= give;
+      }
+    } else {
+      const pool = scoredList.filter(b => b.tier <= 2);
+      const alloc = {};
+      scoredList.forEach(b => alloc[b.id] = 0);
+      for (let pass = 0; pass < 3 && slotsLeft > 0; pass++) {
+        const active = (pass < 2 ? pool : scoredList).filter(b => b.unmet[p] > alloc[b.id]);
+        const needSum = active.reduce((s, b) => s + (b.unmet[p] - alloc[b.id]), 0);
+        if (needSum <= 0) break;
+        let dist = 0;
+        const rems = [];
+        for (const b of active) {
+          const remN = b.unmet[p] - alloc[b.id];
+          const exact = slotsLeft * (remN / needSum);
+          const fl = Math.min(remN, Math.floor(exact));
+          alloc[b.id] += fl; dist += fl;
+          if (remN > fl) rems.push({ b, frac: exact - fl });
+        }
+        slotsLeft -= dist;
+        rems.sort((a, c) => (c.frac - a.frac) || (a.b.rank - c.b.rank));
+        for (const r of rems) {
+          if (slotsLeft <= 0) break;
+          if (alloc[r.b.id] < r.b.unmet[p]) { alloc[r.b.id]++; slotsLeft--; }
+        }
+      }
+      scoredList.forEach(b => {
+        byId[b.id].reached[p] = alloc[b.id];
+        byId[b.id].spent[p] = alloc[b.id] * unitCost;
+      });
+    }
+
+    const totalUnmetP = scoredList.reduce((s, b) => s + b.unmet[p], 0);
+    const totalReachedP = scoredList.reduce((s, b) => s + byId[b.id].reached[p], 0);
+    sectorSummary[p] = {
+      budget: secBudget,
+      unmet: totalUnmetP,
+      reached: totalReachedP,
+      reductionPct: totalUnmetP > 0 ? (totalReachedP / totalUnmetP) * 100 : 0,
+    };
+  }
+
+  let totalReached = 0, totalSpent = 0, t12Reached = 0, t12Spent = 0, t12Unmet = 0;
+  const fundedList = [];
+  scoredList.forEach(b => {
+    const rec = byId[b.id];
+    rec.totalReached = rec.reached.liv + rec.reached.san + rec.reached.edu + rec.reached.soc;
+    rec.totalSpent = rec.spent.liv + rec.spent.san + rec.spent.edu + rec.spent.soc;
+    rec.coveragePct = rec.unmetTotal > 0 ? (rec.totalReached / rec.unmetTotal) * 100 : 0;
+    totalReached += rec.totalReached; totalSpent += rec.totalSpent;
+    if (b.tier <= 2) { t12Reached += rec.totalReached; t12Spent += rec.totalSpent; t12Unmet += rec.unmetTotal; }
+    if (rec.totalReached > 0) fundedList.push(rec);
+  });
+  fundedList.sort((a, b) => b.totalSpent - a.totalSpent);
+
+  return {
+    byId, sectorSummary, totalReached, totalSpent, t12Reached, t12Spent, t12Unmet,
+    t12CoveragePct: t12Unmet > 0 ? (t12Reached / t12Unmet) * 100 : 0,
+    t12BudgetSharePct: totalSpent > 0 ? (t12Spent / totalSpent) * 100 : 0,
+    barangaysFundedCount: fundedList.length,
+    topFundedNames: fundedList.slice(0, 3).map(x => x.name),
+  };
+}
+
+let LAST = null;
+
+function renderAll() {
+  const { list, w } = computeScores(STATE.barangays, STATE.weights);
+  if (!STATE.selectedId || !list.some(b => b.id === STATE.selectedId)) STATE.selectedId = list[0].id;
+
+  const simActive = runSimulation(list, STATE.budget, STATE.split, STATE.costs, STATE.allocMode);
+  const simA = runSimulation(list, STATE.budget, { liv:40, san:30, edu:20, soc:10 }, STATE.costs, STATE.allocMode);
+  const simB = runSimulation(list, STATE.budget, { liv:25, san:25, edu:25, soc:25 }, STATE.costs, STATE.allocMode);
+  const simUniform = runSimulation(list, STATE.budget, STATE.split, STATE.costs, 'uniform');
+  LAST = { list, w, simActive, simA, simB, simUniform };
+
+  renderCommandAndSliders(simActive, simUniform, w);
+  renderLedgerCards(list, simActive);
+  renderMap(list, simActive);
+  renderOutcomes(list, simA, simB, simActive, simUniform);
+  renderAuditTable(list, simActive);
+}
+
+function getNormalizedSplit() {
+  const sum = (STATE.split.liv + STATE.split.san + STATE.split.edu + STATE.split.soc) || 100;
+  const pct = {
+    liv: Math.round((STATE.split.liv / sum) * 100),
+    san: Math.round((STATE.split.san / sum) * 100),
+    edu: Math.round((STATE.split.edu / sum) * 100),
+    soc: Math.round((STATE.split.soc / sum) * 100),
+  };
+  const diff = 100 - (pct.liv + pct.san + pct.edu + pct.soc);
+  if (diff !== 0) {
+    const mx = ['liv','san','edu','soc'].sort((a,b) => pct[b] - pct[a])[0];
+    pct[mx] += diff;
+  }
+  return pct;
+}
+
+function renderCommandAndSliders(sim, simUni, w) {
+  document.getElementById('budgetInput').value = fmtInt(STATE.budget);
+  document.querySelectorAll('.mini-preset[data-budget]').forEach(b =>
+    b.classList.toggle('active', Number(b.dataset.budget) === STATE.budget)
+  );
+  document.getElementById('btnScenA').classList.toggle('active', STATE.activePreset === 'A');
+  document.getElementById('btnScenB').classList.toggle('active', STATE.activePreset === 'B');
+  document.getElementById('btnScenC').classList.toggle('active', STATE.activePreset === 'C');
+  document.getElementById('btnScenCustom').classList.toggle('active', STATE.activePreset === 'CUSTOM');
+  document.getElementById('sideFundedCount').textContent = `${sim.barangaysFundedCount} funded`;
+
+  const gainPct = simUni.t12Reached > 0 ? ((sim.t12Reached - simUni.t12Reached) / simUni.t12Reached) * 100 : 0;
+  document.getElementById('sideBudget').textContent = fmtPeso(STATE.budget);
+  document.getElementById('sideSlots').textContent = `${fmtInt(sim.totalReached)} HH`;
+  document.getElementById('sideT12Share').textContent = fmtPct(sim.t12BudgetSharePct);
+  document.getElementById('sideGain').textContent = `${gainPct >= 0 ? '+' : ''}${gainPct.toFixed(1)}%`;
+
+  const pct = getNormalizedSplit();
+  [['liv','Liv'],['san','San'],['edu','Edu'],['soc','Soc']].forEach(([k, Cap]) => {
+    document.getElementById('bar' + Cap).style.flex = Math.max(0.01, pct[k]);
+    document.getElementById('pct' + Cap).textContent = pct[k] + '%';
+    document.getElementById('peso' + Cap).textContent = fmtPeso(sim.sectorSummary[k].budget);
+    document.getElementById('hh' + Cap).textContent = fmtInt(sim.sectorSummary[k].reached) + ' HH';
+    document.getElementById('sl' + Cap).value = STATE.split[k];
+  });
+
+  document.getElementById('outActiveHdr').textContent = `Active (${pct.liv}/${pct.san}/${pct.edu}/${pct.soc})`;
+  document.getElementById('formulaDisplay').textContent =
+    `BPS = ${w.liv.toFixed(2)} L + ${w.san.toFixed(2)} W + ${w.edu.toFixed(2)} E + ${w.soc.toFixed(2)} S`;
+}
+
+function renderLedgerCards(list, sim) {
+  let rows = [...list];
+  if (STATE.listSearch.trim()) {
+    const q = STATE.listSearch.trim().toLowerCase();
+    rows = rows.filter(b => b.name.toLowerCase().includes(q) || b.matchedPackage.toLowerCase().includes(q));
+  }
+  if (STATE.listTier !== 'all') rows = rows.filter(b => String(b.tier) === STATE.listTier);
+
+  const sorters = {
+    rank: (a, b) => a.rank - b.rank,
+    fundedSpent: (a, b) => sim.byId[b.id].totalSpent - sim.byId[a.id].totalSpent || a.rank - b.rank,
+    fundedHH: (a, b) => sim.byId[b.id].totalReached - sim.byId[a.id].totalReached || a.rank - b.rank,
+    hh: (a, b) => b.hh - a.hh,
+  };
+  rows.sort(sorters[STATE.listSort] || sorters.rank);
+
+  document.getElementById('listCountLabel').textContent = `(${rows.length})`;
+  const limit = STATE.showAllCards ? rows.length : 8;
+  const visible = rows.slice(0, limit);
+
+  // Ensure selected barangay is visible if filtered set contains it
+  if (!STATE.showAllCards && !visible.some(b => b.id === STATE.selectedId)) {
+    const found = rows.find(b => b.id === STATE.selectedId);
+    if (found) visible[visible.length - 1] = found;
+  }
+
+  const stack = document.getElementById('ledgerStack');
+  if (!visible.length) {
+    stack.innerHTML = '<div style="padding:24px; text-align:center; color:var(--ink-muted);">No barangays match the current filter</div>';
+  } else {
+    stack.innerHTML = visible.map(b => {
+      const rec = sim.byId[b.id];
+      const isSel = b.id === STATE.selectedId;
+      const tCls = 't' + b.tier;
+      let drawerHtml = '';
+      if (isSel) {
+        const pCells = PILLARS.map(p => {
+          const r = rec.reached[p.key];
+          const u = b.unmet[p.key];
+          return `
+            <div class="dp-cell">
+              <div class="dp-top"><span>${p.short}</span><strong class="tnum">${fmtPct(b[p.key])}</strong></div>
+              <div class="dp-foot tnum">Unmet ${fmtInt(u)} · Funded ${fmtInt(r)}${r > 0 && r === u ? ' (cleared)' : ''}</div>
+            </div>`;
+        }).join('');
+        drawerHtml = `
+          <div class="row-drawer">
+            <div class="drawer-pillars">${pCells}</div>
+            <div class="drawer-notes">
+              <div><strong>OSCY root cause (D06):</strong> ${b.oscyCause}</div>
+              <div><strong>Social ID gap (B06/B07/B11):</strong> ${b.idGap}</div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+                <span class="tnum" style="color:var(--ink-muted);">PSGC ${b.psgc} · ${fmtInt(b.pop2020)} residents</span>
+                <button class="btn btn-sm" onclick="event.stopPropagation(); openEditBarangayModal('${b.id}')">Edit rates</button>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      return `
+        <div class="ledger-row${isSel ? ' selected' : ''}" onclick="selectBarangay('${b.id}')">
+          <div class="row-grid">
+            <div class="rank-badge ${tCls}">${b.rank}</div>
+            <div>
+              <div class="bgy-main-name">
+                <span>${b.name}</span>
+                <span class="quiet-tag ${tCls}">Tier ${b.tier}</span>
+              </div>
+              <div class="bgy-sub-meta tnum">${b.zone} · ${fmtInt(b.hh)} households</div>
+            </div>
+            <div class="row-mid">
+              <div class="row-bps tnum">BPS ${b.bps.toFixed(1)}</div>
+              <div class="row-pkg">${b.matchedPackage}</div>
+            </div>
+            <div class="row-right">
+              <div class="row-peso">${fmtPeso(rec.totalSpent)}</div>
+              <div class="row-slots tnum">${fmtInt(rec.totalReached)} slots (${fmtPct(rec.coveragePct)})</div>
+              <button class="btn ${isSel ? 'btn-accent' : ''} btn-sm" onclick="event.stopPropagation(); selectBarangay('${b.id}')">${isSel ? 'Selected' : 'Inspect'}</button>
+            </div>
+          </div>
+          ${drawerHtml}
+        </div>`;
+    }).join('');
+  }
+
+  const btn = document.getElementById('toggleShowAllBtn');
+  if (rows.length <= 8) {
+    btn.style.display = 'none';
+  } else {
+    btn.style.display = 'inline-flex';
+    btn.textContent = STATE.showAllCards ? 'Show top 8' : `Show all ${rows.length}`;
+  }
+  document.getElementById('ledgerFooterInfo').textContent =
+    `Showing ${visible.length} of ${rows.length} barangays · Select a card to inspect Form 2 indicators`;
+}
+
+function selectBarangay(id) {
+  STATE.selectedId = id;
+  renderLedgerCards(LAST.list, LAST.simActive);
+  renderMap(LAST.list, LAST.simActive);
+  renderAuditTable(LAST.list, LAST.simActive);
+}
+
+function toggleShowAll() {
+  STATE.showAllCards = !STATE.showAllCards;
+  renderLedgerCards(LAST.list, LAST.simActive);
+}
+
+// ==================== MAP RENDERER (INSIDE DEEP MAROON DOCK) ====================
+function getDockPolyColor(b, rec, minMax) {
+  if (STATE.mapLayer === 'tiers') {
+    if (b.tier === 1) return '#D6A13C';  // Warm ochre gold for Tier 1 Critical
+    if (b.tier === 2) return '#9A5B5F';  // Muted warm rose-stone for Tier 2 High
+    return '#703439';                    // Quiet deep maroon-slate for Tier 3 Moderate
+  }
+  if (STATE.mapLayer === 'funded') {
+    if (!rec || rec.totalReached === 0) return '#66282E';
+    const ratio = Math.min(1, rec.coveragePct / 60);
+    return lerpHex('#B48049', '#F0C86E', ratio);
+  }
+  const span = (minMax.max - minMax.min) || 1;
+  const t = (b[STATE.pillarLayer] - minMax.min) / span;
+  return lerpHex('#6B2A30', '#E4B554', t);
+}
+
+function renderMap(list, sim) {
+  const selBgy = list.find(x => x.id === STATE.selectedId) || list[0];
+  document.getElementById('dockZoneMeta').textContent = `Selected barangay · ${selBgy.zone}`;
+  document.getElementById('dockBgyName').textContent = `Brgy. ${selBgy.name}`;
+  document.getElementById('dockTierRank').textContent = `Tier ${selBgy.tier} · Rank ${selBgy.rank} of 35`;
+  document.getElementById('dockBpsVal').textContent = `BPS ${selBgy.bps.toFixed(1)}`;
+
+  const polyGroup = document.getElementById('polygonsGroup');
+  const labelGroup = document.getElementById('labelsGroup');
+  let minMax = { min: 0, max: 100 };
+  if (STATE.mapLayer === 'pillar') {
+    const vals = list.map(b => b[STATE.pillarLayer]);
+    minMax = { min: Math.min(...vals), max: Math.max(...vals) };
+  }
+
+  polyGroup.innerHTML = '';
+  labelGroup.innerHTML = '';
+
+  list.forEach(b => {
+    const rec = sim.byId[b.id];
+    const fill = getDockPolyColor(b, rec, minMax);
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', b.path);
+    path.setAttribute('fill', fill);
+    path.setAttribute('class', 'bgy-poly' + (b.id === STATE.selectedId ? ' selected' : ''));
+    path.addEventListener('mouseenter', e => showTooltip(e, b, rec));
+    path.addEventListener('mousemove', e => moveTooltip(e));
+    path.addEventListener('mouseleave', hideTooltip);
+    path.addEventListener('click', () => selectBarangay(b.id));
+    polyGroup.appendChild(path);
+
+    if (STATE.showLabels && (b.svgArea > 2000 || b.id === STATE.selectedId || b.rank <= 5 || b.name === 'Poblacion')) {
+      const txt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      txt.setAttribute('x', b.cx);
+      txt.setAttribute('y', b.cy + 2.5);
+      const isLightFill = (STATE.mapLayer === 'tiers' && b.tier === 1) ||
+        (STATE.mapLayer === 'funded' && rec && rec.coveragePct > 30) ||
+        (STATE.mapLayer === 'pillar' && (b[STATE.pillarLayer] - minMax.min) / ((minMax.max - minMax.min) || 1) > 0.65);
+      txt.setAttribute('class', 'bgy-lbl' + (isLightFill ? ' on-light' : ''));
+      txt.textContent = b.name;
+      labelGroup.appendChild(txt);
+    }
+  });
+
+  const selNode = polyGroup.querySelector('.bgy-poly.selected');
+  if (selNode) polyGroup.appendChild(selNode);
+
+  const leg = document.getElementById('mapLegend');
+  if (STATE.mapLayer === 'tiers') {
+    leg.innerHTML = `
+      <span><i class="leg-dot" style="background:#D6A13C;"></i>T1</span>
+      <span><i class="leg-dot" style="background:#9A5B5F;"></i>T2</span>
+      <span><i class="leg-dot" style="background:#703439;"></i>T3</span>`;
+  } else if (STATE.mapLayer === 'funded') {
+    leg.innerHTML = `
+      <span><i class="leg-dot" style="background:#F0C86E;"></i>Funded (${sim.barangaysFundedCount})</span>
+      <span><i class="leg-dot" style="background:#66282E;"></i>Unfunded</span>`;
+  } else {
+    leg.innerHTML = `
+      <span><i class="leg-dot" style="background:#6B2A30;"></i>${fmtPct(minMax.min)}</span>
+      <span><i class="leg-dot" style="background:#E4B554;"></i>${fmtPct(minMax.max)}</span>`;
+  }
+
+  applyMapTransform();
+}
+
+function showTooltip(e, b, rec) {
+  const tt = document.getElementById('mapTooltip');
+  tt.innerHTML = `
+    <div class="tt-head"><span class="tt-title">${b.name}</span><span class="tt-tier">Tier ${b.tier} · #${b.rank}</span></div>
+    <div class="tt-row"><span>Zone &amp; HH</span><strong class="tnum">${b.zone} · ${fmtInt(b.hh)}</strong></div>
+    <div class="tt-row"><span>BPS score</span><strong class="tnum">${b.bps.toFixed(1)}</strong></div>
+    <div class="tt-row"><span>Matched aid</span><strong>${b.matchedPackage}</strong></div>
+    <div class="tt-row" style="margin-top:6px; padding-top:6px; border-top:1px solid rgba(251,248,243,0.14);">
+      <span>Active budget</span><strong class="tnum" style="color:#D6A13C;">${fmtPeso(rec.totalSpent)}</strong>
+    </div>
+    <div class="tt-row"><span>Funded slots</span><strong class="tnum">${fmtInt(rec.totalReached)} HH (${fmtPct(rec.coveragePct)})</strong></div>`;
+  tt.classList.add('visible');
+  moveTooltip(e);
+}
+
+function moveTooltip(e) {
+  const rect = document.getElementById('mapStage').getBoundingClientRect();
+  const tt = document.getElementById('mapTooltip');
+  let x = e.clientX - rect.left + 12;
+  let y = e.clientY - rect.top - 12;
+  if (x + 245 > rect.width) x = e.clientX - rect.left - 235;
+  if (y + 150 > rect.height) y = rect.height - 156;
+  if (y < 8) y = 8;
+  tt.style.left = x + 'px';
+  tt.style.top = y + 'px';
+}
+function hideTooltip() { document.getElementById('mapTooltip').classList.remove('visible'); }
+
+function applyMapTransform() {
+  const cx = 240.0, cy = 371.5;
+  document.getElementById('mapViewport').setAttribute(
+    'transform',
+    `translate(${cx + STATE.panX},${cy + STATE.panY}) scale(${STATE.zoom}) translate(${-cx},${-cy})`
+  );
+}
+
+// ==================== VIEW 2: OUTCOMES & PRIMARY SVG CHART ====================
+function renderOutcomes(list, simA, simB, simAct, simUni) {
+  const gainPct = simUni.t12Reached > 0 ? ((simAct.t12Reached - simUni.t12Reached) / simUni.t12Reached) * 100 : 0;
+  const extraHH = simAct.t12Reached - simUni.t12Reached;
+
+  document.getElementById('outEffPct').textContent = `${gainPct >= 0 ? '+' : ''}${gainPct.toFixed(1)}%`;
+  document.getElementById('outEffCompare').textContent =
+    `${extraHH >= 0 ? '+' : ''}${fmtInt(extraHH)} Tier 1–2 slots vs uniform split at ${fmtPeso(STATE.budget)}`;
+  document.getElementById('outTotalHH').textContent = fmtInt(simAct.totalReached);
+  document.getElementById('outTotalSub').textContent = `${fmtPct(simAct.t12CoveragePct)} of Tier 1–2 unmet need`;
+  document.getElementById('outFundShare').textContent = fmtPct(simAct.t12BudgetSharePct);
+  document.getElementById('outFundSub').textContent = `vs ${fmtPct(simUni.t12BudgetSharePct)} under uniform 1/35`;
+  document.getElementById('outBgyCount').textContent = `${simAct.barangaysFundedCount}`;
+  document.getElementById('outBgySub').textContent = `Top: ${simAct.topFundedNames.join(', ')}`;
+
+  const fmtDrops = s =>
+    `Liv −${s.sectorSummary.liv.reductionPct.toFixed(1)}% · WASH −${s.sectorSummary.san.reductionPct.toFixed(1)}%<br>OSCY −${s.sectorSummary.edu.reductionPct.toFixed(1)}% · Soc −${s.sectorSummary.soc.reductionPct.toFixed(1)}%`;
+
+  const rows = [
+    ['Barangays funded',
+     `${simA.barangaysFundedCount} barangays`,
+     `${simB.barangaysFundedCount} barangays`,
+     `<strong>${simAct.barangaysFundedCount} barangays</strong>`,
+     `35 barangays (${fmtPeso(STATE.budget/35)} each)`],
+    ['Total household slots',
+     `<span class="tnum">${fmtInt(simA.totalReached)}</span>`,
+     `<span class="tnum">${fmtInt(simB.totalReached)}</span>`,
+     `<strong class="tnum">${fmtInt(simAct.totalReached)}</strong>`,
+     `<span class="tnum">${fmtInt(simUni.totalReached)}</span>`],
+    ['Tier 1–2 high-need reach',
+     `<span class="tnum">${fmtInt(simA.t12Reached)} (${fmtPct(simA.t12BudgetSharePct)} funds)</span>`,
+     `<span class="tnum">${fmtInt(simB.t12Reached)} (${fmtPct(simB.t12BudgetSharePct)} funds)</span>`,
+     `<strong class="tnum">${fmtInt(simAct.t12Reached)} (${fmtPct(simAct.t12BudgetSharePct)} funds)</strong>`,
+     `<span class="tnum">${fmtInt(simUni.t12Reached)} (${fmtPct(simUni.t12BudgetSharePct)} funds)</span>`],
+    ['Projected CBMS deficit drop',
+     `<span class="tnum" style="font-size:12px;">${fmtDrops(simA)}</span>`,
+     `<span class="tnum" style="font-size:12px;">${fmtDrops(simB)}</span>`,
+     `<span class="tnum" style="font-size:12px; color:var(--ink);">${fmtDrops(simAct)}</span>`,
+     `<span class="tnum" style="font-size:12px;">${fmtDrops(simUni)}</span>`],
+  ];
+  document.getElementById('outcomesTableBody').innerHTML = rows.map(r =>
+    `<tr><td style="color:var(--ink); font-weight:500;">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td style="background:#FBF6EC; color:var(--ink);">${r[3]}</td><td>${r[4]}</td></tr>`
+  ).join('');
+
+  // Primary SVG Horizontal Grouped Bar Chart (Single Ochre Accent Leading Neutral Ramp)
+  const maxVal = Math.max(50, ...PILLARS.flatMap(p => [
+    simAct.sectorSummary[p.key].reached,
+    simA.sectorSummary[p.key].reached,
+    simB.sectorSummary[p.key].reached,
+    simUni.sectorSummary[p.key].reached,
+  ]));
+  const niceMax = Math.ceil(maxVal / 100) * 100;
+  const cw = 640, ch = 280, padL = 132, padR = 44, padT = 24, padB = 36;
+  const plotW = cw - padL - padR, plotH = ch - padT - padB;
+  const groupH = plotH / 4;
+
+  let grid = '';
+  for (let i = 0; i <= 4; i++) {
+    const val = Math.round((niceMax / 4) * i);
+    const x = padL + (plotW / 4) * i;
+    grid += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="rgba(31,27,22,0.08)" stroke-width="1"/>`;
+    grid += `<text x="${x}" y="${ch - 10}" text-anchor="middle" font-size="11" fill="#7B7266" font-family="Poppins,sans-serif">${fmtInt(val)}</text>`;
+  }
+
+  let bars = '';
+  PILLARS.forEach((p, idx) => {
+    const gy = padT + idx * groupH;
+    const series = [
+      { label: 'Active', val: simAct.sectorSummary[p.key].reached, fill: '#D6A13C' },
+      { label: 'Scen A', val: simA.sectorSummary[p.key].reached, fill: '#5B191F' },
+      { label: 'Scen B', val: simB.sectorSummary[p.key].reached, fill: '#A89F94' },
+      { label: 'Uniform', val: simUni.sectorSummary[p.key].reached, fill: '#D6CFC5' },
+    ];
+    bars += `<text x="${padL - 12}" y="${gy + groupH/2 + 4}" text-anchor="end" font-size="12" font-weight="500" fill="#1F1B16" font-family="Poppins,sans-serif">${p.short}</text>`;
+    series.forEach((s, si) => {
+      const bh = 9;
+      const by = gy + 8 + si * 11;
+      const bw = Math.max(2, (s.val / niceMax) * plotW);
+      bars += `<rect x="${padL}" y="${by}" width="${bw.toFixed(1)}" height="${bh}" rx="3" fill="${s.fill}"/>`;
+      if (si === 0) {
+        bars += `<text x="${(padL + bw + 6).toFixed(1)}" y="${by + 8}" font-size="11" font-weight="600" fill="#1F1B16" font-family="Montserrat,sans-serif">${fmtInt(s.val)}</text>`;
+      }
+    });
+  });
+
+  document.getElementById('primaryReachSvg').innerHTML = `
+    <div style="display:flex; gap:16px; margin-bottom:8px; font-size:12px; color:var(--ink-2); flex-wrap:wrap;">
+      <span><i class="leg-dot" style="background:#D6A13C;"></i>Active scenario</span>
+      <span><i class="leg-dot" style="background:#5B191F;"></i>Scenario A</span>
+      <span><i class="leg-dot" style="background:#A89F94;"></i>Scenario B</span>
+      <span><i class="leg-dot" style="background:#D6CFC5;"></i>Uniform 1/35</span>
+    </div>
+    <svg viewBox="0 0 ${cw} ${ch}" style="width:100%; height:auto; display:block;">${grid}${bars}</svg>`;
+
+  // Narrow 1/3 Ranked Reduction List
+  const totHH = list.reduce((s, b) => s + b.hh, 0) || 1;
+  const rankedDrops = PILLARS.map(p => {
+    const s = simAct.sectorSummary[p.key];
+    return {
+      ...p,
+      before: (s.unmet / totHH) * 100,
+      after: Math.max(0, ((s.unmet - s.reached) / totHH) * 100),
+      drop: s.reductionPct,
+    };
+  }).sort((a, b) => b.drop - a.drop);
+
+  document.getElementById('reductionList').innerHTML = rankedDrops.map(d => `
+    <div class="red-item">
+      <div class="red-top">
+        <span style="font-weight:500; color:var(--ink);">${d.label}</span>
+        <span class="red-drop tnum">−${d.drop.toFixed(1)}%</span>
+      </div>
+      <div class="red-track"><div class="red-bar" style="width:${Math.min(100, d.drop * 2.5)}%;"></div></div>
+      <div class="red-meta tnum">${d.before.toFixed(1)}% baseline → ${d.after.toFixed(1)}% post-AIP</div>
+    </div>`).join('');
+}
+
+// ==================== VIEW 3: 35-BARANGAY AUDIT TABLE ====================
+function renderAuditTable(list, sim) {
+  let rows = [...list];
+  if (STATE.auditSearch.trim()) {
+    const q = STATE.auditSearch.trim().toLowerCase();
+    rows = rows.filter(b => b.name.toLowerCase().includes(q) || b.matchedPackage.toLowerCase().includes(q));
+  }
+  if (STATE.auditTier !== 'all') rows = rows.filter(b => String(b.tier) === STATE.auditTier);
+  if (STATE.auditZone !== 'all') rows = rows.filter(b => b.zone === STATE.auditZone);
+
+  document.getElementById('auditTableBody').innerHTML = rows.map(b => {
+    const rec = sim.byId[b.id];
+    const tCls = 't' + b.tier;
+    const selCls = b.id === STATE.selectedId ? ' selected-row' : '';
+    return `
+      <tr class="clickable${selCls}" onclick="jumpToBarangay('${b.id}')">
+        <td class="ctr tnum" style="font-weight:500; color:var(--ink);">${b.rank}</td>
+        <td style="font-weight:500; color:var(--ink);">${b.name}</td>
+        <td>${b.zone}</td>
+        <td class="num">${fmtInt(b.hh)}</td>
+        <td class="num">${fmtPct(b.liv)}</td>
+        <td class="num">${fmtPct(b.san)}</td>
+        <td class="num">${fmtPct(b.edu)}</td>
+        <td class="num">${fmtPct(b.soc)}</td>
+        <td class="num" style="font-weight:600; color:var(--ink);">${b.bps.toFixed(1)}</td>
+        <td class="ctr"><span class="quiet-tag ${tCls}">Tier ${b.tier}</span></td>
+        <td>${b.matchedPackage}</td>
+        <td class="num" style="font-weight:${rec.totalSpent > 0 ? 600 : 400}; color:${rec.totalSpent > 0 ? 'var(--ink)' : 'var(--ink-muted)'};">${fmtPeso(rec.totalSpent)}</td>
+        <td class="num">${fmtInt(rec.totalReached)}</td>
+      </tr>`;
+  }).join('');
+}
+
+function jumpToBarangay(id) {
+  STATE.selectedId = id;
+  switchView('simulator');
+  renderAll();
+}
+
+// ==================== VIEW SWITCHING & CONTROLS ====================
+function switchView(viewId) {
+  STATE.activeView = viewId;
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + viewId));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.toggle('active', n.dataset.view === viewId));
+}
+
+function focusSliders() {
+  if (STATE.activeView !== 'simulator') switchView('simulator');
+  document.getElementById('dockSliders').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function applyPreset(key) {
+  const map = { A: { liv:40, san:30, edu:20, soc:10 }, B: { liv:25, san:25, edu:25, soc:25 }, C: { liv:20, san:15, edu:35, soc:30 } };
+  STATE.split = { ...map[key] };
+  STATE.activePreset = key;
+  renderAll();
+}
+
+function setAllocMode(mode) {
+  STATE.allocMode = mode;
+  renderAll();
+}
+
+function setMapLayer(layer) {
+  STATE.mapLayer = layer;
+  document.querySelectorAll('.dock-layer-btn').forEach(b => b.classList.toggle('active', b.dataset.layer === layer));
+  document.getElementById('pillarSubselect').classList.toggle('open', layer === 'pillar');
+  renderMap(LAST.list, LAST.simActive);
+}
+
+function setPillarLayer(p) {
+  STATE.pillarLayer = p;
+  document.querySelectorAll('.pillar-sub-btn').forEach(b => b.classList.toggle('active', b.dataset.p === p));
+  renderMap(LAST.list, LAST.simActive);
+}
+
+function handleSliderInput(changedKey, newVal) {
+  newVal = Math.max(0, Math.min(100, Number(newVal)));
+  const lock = document.getElementById('lock100').checked;
+  if (!lock) {
+    STATE.split[changedKey] = newVal;
+  } else {
+    const others = ['liv','san','edu','soc'].filter(k => k !== changedKey);
+    const rem = 100 - newVal;
+    const otherSum = others.reduce((s, k) => s + STATE.split[k], 0);
+    STATE.split[changedKey] = newVal;
+    if (otherSum <= 0) {
+      const each = Math.floor(rem / 3);
+      others.forEach((k, i) => STATE.split[k] = i === 0 ? rem - each * 2 : each);
+    } else {
+      let assigned = 0;
+      others.forEach((k, i) => {
+        if (i === others.length - 1) STATE.split[k] = Math.max(0, rem - assigned);
+        else {
+          const v = Math.round(rem * (STATE.split[k] / otherSum));
+          STATE.split[k] = v; assigned += v;
+        }
+      });
+    }
+  }
+  STATE.activePreset = 'CUSTOM';
+  renderAll();
+}
+
+function resetCalibration() {
+  STATE.costs = { liv:12000, san:10000, edu:6000, soc:2500 };
+  STATE.weights = { liv:25, san:25, edu:25, soc:25 };
+  ['Liv','San','Edu','Soc'].forEach(s => {
+    const k = s.toLowerCase();
+    document.getElementById('cost' + s).value = STATE.costs[k];
+    document.getElementById('w' + s).value = STATE.weights[k];
+  });
+  renderAll();
+}
+
+// ==================== MODALS, CSV IMPORT & EXPORT ====================
+function openModal(id) { document.getElementById(id).classList.add('open'); }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+function openEditBarangayModal(id) {
+  STATE.selectedId = id;
+  const b = LAST.list.find(x => x.id === id);
+  if (!b) return;
+  document.getElementById('editBgyTitle').textContent = `Edit Brgy. ${b.name}`;
+  document.getElementById('edHH').value = b.hh;
+  document.getElementById('edLiv').value = b.liv;
+  document.getElementById('edSan').value = b.san;
+  document.getElementById('edEdu').value = b.edu;
+  document.getElementById('edSoc').value = b.soc;
+  openModal('editBgyModal');
+}
+
+function saveBarangayEdit() {
+  const t = STATE.barangays.find(x => x.id === STATE.selectedId);
+  if (!t) return;
+  t.hh = Math.max(1, parseInt(document.getElementById('edHH').value, 10) || t.hh);
+  t.liv = Math.max(0, Math.min(100, parseFloat(document.getElementById('edLiv').value) || 0));
+  t.san = Math.max(0, Math.min(100, parseFloat(document.getElementById('edSan').value) || 0));
+  t.edu = Math.max(0, Math.min(100, parseFloat(document.getElementById('edEdu').value) || 0));
+  t.soc = Math.max(0, Math.min(100, parseFloat(document.getElementById('edSoc').value) || 0));
+  closeModal('editBgyModal');
+  renderAll();
+}
+
+function normalizeName(s) {
+  return String(s || '').toLowerCase().replace(/santa\s+/g, 'sta. ').replace(/laguinbanua/g, 'laguinbanwa').replace(/[^a-z0-9]/g, '');
+}
+function parseCSVLine(line) {
+  const res = []; let cur = '', inQ = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') inQ = !inQ;
+    else if (ch === ',' && !inQ) { res.push(cur.trim()); cur = ''; }
+    else cur += ch;
+  }
+  res.push(cur.trim()); return res;
+}
+
+document.getElementById('csvFileInput').addEventListener('change', e => {
+  const file = e.target.files[0]; if (!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    const lines = ev.target.result.split(/\r?\n/).filter(l => l.trim());
+    if (lines.length < 2) { document.getElementById('importFeedback').textContent = 'CSV appears empty.'; return; }
+    const hdr = parseCSVLine(lines[0]).map(h => h.toLowerCase());
+    const idxName = hdr.findIndex(h => h.includes('barangay') || h === 'name' || h === 'bgy');
+    const idxHH = hdr.findIndex(h => h === 'hh' || h.includes('household'));
+    const idxLiv = hdr.findIndex(h => h.includes('liv'));
+    const idxSan = hdr.findIndex(h => h.includes('san') || h.includes('wash'));
+    const idxEdu = hdr.findIndex(h => h.includes('edu') || h.includes('oscy') || h.includes('youth'));
+    const idxSoc = hdr.findIndex(h => h.includes('soc'));
+    const idxOscy = hdr.findIndex(h => h.includes('cause'));
+    const idxId = hdr.findIndex(h => h.includes('id_gap') || h.includes('idgap'));
+
+    if (idxName < 0 || idxLiv < 0 || idxSan < 0 || idxEdu < 0 || idxSoc < 0) {
+      document.getElementById('importFeedback').innerHTML = '<span style="color:#8C1D24;">Missing required columns: barangay, hh, liv_pct, san_pct, edu_pct, soc_pct.</span>';
+      return;
+    }
+    const lookup = {}; STATE.barangays.forEach(b => lookup[normalizeName(b.name)] = b);
+    let updated = 0;
+    for (let i = 1; i < lines.length; i++) {
+      const cols = parseCSVLine(lines[i]);
+      const m = lookup[normalizeName(cols[idxName])];
+      if (!m) continue;
+      if (idxHH >= 0 && !isNaN(parseFloat(cols[idxHH]))) m.hh = Math.max(1, Math.round(parseFloat(cols[idxHH])));
+      m.liv = Math.max(0, Math.min(100, parseFloat(cols[idxLiv]) || 0));
+      m.san = Math.max(0, Math.min(100, parseFloat(cols[idxSan]) || 0));
+      m.edu = Math.max(0, Math.min(100, parseFloat(cols[idxEdu]) || 0));
+      m.soc = Math.max(0, Math.min(100, parseFloat(cols[idxSoc]) || 0));
+      if (idxOscy >= 0 && cols[idxOscy]) m.oscyCause = cols[idxOscy];
+      if (idxId >= 0 && cols[idxId]) m.idGap = cols[idxId];
+      updated++;
+    }
+    if (updated > 0) {
+      STATE.isVerifiedData = true;
+      document.getElementById('statusDot').classList.add('verified');
+      document.getElementById('statusText').textContent = `PSA CBMS loaded (${updated}/35)`;
+      const b = document.getElementById('calDataBadge');
+      b.className = 'quiet-tag t3'; b.textContent = `PSA CBMS loaded (${updated}/35)`;
+      document.getElementById('importFeedback').innerHTML = `<span style="color:#2D6F6B;">Imported ${updated} of 35 barangays from ${file.name}.</span>`;
+      renderAll();
+    } else {
+      document.getElementById('importFeedback').innerHTML = '<span style="color:#8C1D24;">No barangay names matched Ibajay. Download the CSV template first.</span>';
+    }
+  };
+  reader.readAsText(file);
+});
+
+function resetDemoData() {
+  STATE.barangays = JSON.parse(JSON.stringify(INITIAL_BARANGAYS));
+  STATE.isVerifiedData = false;
+  document.getElementById('statusDot').classList.remove('verified');
+  document.getElementById('statusText').textContent = 'Demo CBMS data';
+  const b = document.getElementById('calDataBadge');
+  b.className = 'quiet-tag t2'; b.textContent = 'Demo CBMS data';
+  document.getElementById('importFeedback').textContent = 'Restored demo dataset.';
+  renderAll();
+}
+
+function triggerDownload(filename, text, mime = 'text/plain;charset=utf-8') {
+  const blob = new Blob([text], { type: mime });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = filename; a.click();
+  URL.revokeObjectURL(a.href);
+}
+function downloadTemplateCSV() {
+  const h = 'psgc,barangay,zone,hh,liv_pct,san_pct,edu_pct,soc_pct,oscy_cause,id_gap';
+  const rows = INITIAL_BARANGAYS.map(b => `${b.psgc},"${b.name}",${b.zone},${b.hh},${b.liv},${b.san},${b.edu},${b.soc},"${b.oscyCause}","${b.idGap}"`);
+  triggerDownload('Ibajay_PSA_CBMS_Template_35Barangays.csv', [h, ...rows].join('\n'), 'text/csv;charset=utf-8');
+}
+function downloadActiveCSV() {
+  const { list, simActive } = LAST;
+  const h = 'rank,tier,psgc,barangay,zone,hh,liv_pct,san_pct,edu_pct,soc_pct,bps,matched_package,funded_peso,funded_hh_slots';
+  const rows = list.map(b => {
+    const rec = simActive.byId[b.id];
+    return `${b.rank},Tier ${b.tier},${b.psgc},"${b.name}",${b.zone},${b.hh},${b.liv},${b.san},${b.edu},${b.soc},${b.bps},"${b.matchedPackage}",${rec.totalSpent},${rec.totalReached}`;
+  });
+  triggerDownload('Project_BAYANI_Ibajay_Simulation_Results.csv', [h, ...rows].join('\n'), 'text/csv;charset=utf-8');
+}
+function openExportModal() {
+  const { list, simA, simB, simActive, simUniform } = LAST;
+  const totHH = list.reduce((s, b) => s + b.hh, 0);
+  const top5 = list.slice(0, 5);
+  const top5HHShare = (top5.reduce((s, b) => s + b.hh, 0) / totHH) * 100;
+  const totUnmetAll = list.reduce((s, b) => s + b.unmet.liv + b.unmet.san + b.unmet.edu + b.unmet.soc, 0);
+  const top5UnmetShare = (top5.reduce((s, b) => s + b.unmet.liv + b.unmet.san + b.unmet.edu + b.unmet.soc, 0) / totUnmetAll) * 100;
+  const gainPct = simUniform.t12Reached > 0 ? ((simActive.t12Reached - simUniform.t12Reached) / simUniform.t12Reached) * 100 : 0;
+  const mRate = k => ((list.reduce((s,b) => s + b.unmet[k], 0) / totHH) * 100).toFixed(1) + '%';
+
+  const lines = [
+    `Project BAYANI — Computed Summary (${STATE.isVerifiedData ? 'Verified PSA CBMS data' : 'Demo illustrative data — replace with PSA CSV'})`,
+    `Municipality of Ibajay, Aklan · 35 barangays · ${fmtInt(totHH)} HH · Budget: ${fmtPeso(STATE.budget)}`,
+    ``,
+    `1. Municipal baseline (Slide 3 / Brief Section 3)`,
+    `   Livelihood: ${mRate('liv')} · Sanitation: ${mRate('san')} · Youth/OSCY: ${mRate('edu')} · Soc. prot.: ${mRate('soc')}`,
+    `   Top 5 barangays: ${top5HHShare.toFixed(1)}% of households, ${top5UnmetShare.toFixed(1)}% of multi-sector unmet need`,
+    ``,
+    `2. Top 5 priority barangays (Slide 4 / Brief Table 1)`,
+    ...top5.map(b => `   #${b.rank} ${b.name.padEnd(14)} HH:${String(b.hh).padStart(4)} L:${b.liv.toFixed(1)}% W:${b.san.toFixed(1)}% E:${b.edu.toFixed(1)}% S:${b.soc.toFixed(1)}% BPS:${b.bps.toFixed(1)} | ${b.matchedPackage}`),
+    ``,
+    `3. Scenario comparison at ${fmtPeso(STATE.budget)} (Slide 7 / Brief Table 2)`,
+    `   Scenario A (40/30/20/10): ${simA.barangaysFundedCount} barangays · ${fmtInt(simA.totalReached)} slots · ${fmtInt(simA.t12Reached)} Tier 1–2 HH`,
+    `   Scenario B (25/25/25/25): ${simB.barangaysFundedCount} barangays · ${fmtInt(simB.totalReached)} slots · ${fmtInt(simB.t12Reached)} Tier 1–2 HH`,
+    `   Uniform 1/35 split:       35 barangays · ${fmtInt(simUniform.totalReached)} slots · ${fmtInt(simUniform.t12Reached)} Tier 1–2 HH`,
+    ``,
+    `4. Active efficiency vs uniform 1/35 split`,
+    `   +${gainPct.toFixed(1)}% more verified Tier 1–2 high-need slots (+${fmtInt(simActive.t12Reached - simUniform.t12Reached)} HH)`,
+    `   ${simActive.t12BudgetSharePct.toFixed(1)}% of funds directed to Tier 1 and Tier 2 barangays`,
+  ];
+  document.getElementById('exportText').textContent = lines.join('\n');
+  openModal('exportModal');
+}
+function copyExportText() { navigator.clipboard?.writeText(document.getElementById('exportText').textContent); }
+function downloadExportTxt() { triggerDownload('Project_BAYANI_Pitch_Deck_Numbers.txt', document.getElementById('exportText').textContent); }
+
+// ==================== EVENT WIRING ====================
+document.getElementById('budgetInput').addEventListener('change', e => {
+  const parsed = Number(String(e.target.value).replace(/[^0-9.]/g, ''));
+  STATE.budget = Math.max(100000, Math.min(50000000, parsed || 5000000));
+  renderAll();
+});
+document.querySelectorAll('.mini-preset[data-budget]').forEach(btn => {
+  btn.addEventListener('click', () => { STATE.budget = Number(btn.dataset.budget); renderAll(); });
+});
+['Liv','San','Edu','Soc'].forEach(s => {
+  const k = s.toLowerCase();
+  document.getElementById('sl' + s).addEventListener('input', e => handleSliderInput(k, e.target.value));
+  document.getElementById('cost' + s).addEventListener('input', e => { STATE.costs[k] = Math.max(100, Number(e.target.value) || 1000); renderAll(); });
+  document.getElementById('w' + s).addEventListener('input', e => { STATE.weights[k] = Math.max(0, Number(e.target.value) || 0); renderAll(); });
+});
+
+document.getElementById('listSearch').addEventListener('input', e => { STATE.listSearch = e.target.value; renderLedgerCards(LAST.list, LAST.simActive); });
+document.getElementById('listTierFilter').addEventListener('change', e => { STATE.listTier = e.target.value; renderLedgerCards(LAST.list, LAST.simActive); });
+document.getElementById('listSort').addEventListener('change', e => { STATE.listSort = e.target.value; renderLedgerCards(LAST.list, LAST.simActive); });
+document.getElementById('auditSearch').addEventListener('input', e => { STATE.auditSearch = e.target.value; renderAuditTable(LAST.list, LAST.simActive); });
+document.getElementById('auditTier').addEventListener('change', e => { STATE.auditTier = e.target.value; renderAuditTable(LAST.list, LAST.simActive); });
+document.getElementById('auditZone').addEventListener('change', e => { STATE.auditZone = e.target.value; renderAuditTable(LAST.list, LAST.simActive); });
+
+document.getElementById('toggleLabels').addEventListener('change', e => { STATE.showLabels = e.target.checked; renderMap(LAST.list, LAST.simActive); });
+document.getElementById('zoomInBtn').addEventListener('click', () => { STATE.zoom = Math.min(3.2, +(STATE.zoom * 1.25).toFixed(2)); applyMapTransform(); });
+document.getElementById('zoomOutBtn').addEventListener('click', () => { STATE.zoom = Math.max(0.85, +(STATE.zoom / 1.25).toFixed(2)); applyMapTransform(); });
+document.getElementById('zoomResetBtn').addEventListener('click', () => { STATE.zoom = 1; STATE.panX = 0; STATE.panY = 0; applyMapTransform(); });
+
+let dragging = false, dx = 0, dy = 0;
+document.getElementById('ibajayMap').addEventListener('mousedown', e => {
+  if (e.target.classList.contains('bgy-poly')) return;
+  dragging = true; dx = e.clientX - STATE.panX; dy = e.clientY - STATE.panY;
+});
+window.addEventListener('mousemove', e => { if (!dragging) return; STATE.panX = e.clientX - dx; STATE.panY = e.clientY - dy; applyMapTransform(); });
+window.addEventListener('mouseup', () => { dragging = false; });
+
+renderAll();
+</script>
+</body>
+</html>
