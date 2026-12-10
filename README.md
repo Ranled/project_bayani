@@ -1,9 +1,7 @@
 # Project BAYANI
 
 **Barangay Analytics for Youth, Assistance, Needs, and Intervention**  
-*Community Priority Map & “What If?” LGU Budget Simulator — Municipality of Ibajay, Aklan (35 Barangays)*
-
-An offline-ready, explainable Local Government Unit (LGU) decision-support web application built for **PSA KomuniAksyon · IDEA CTRL: CBMS Innovation Challenge (2026)** by **Team BAYANI** (Aklan State University – Ibajay Campus).
+*Community Priority Map & “What If?” LGU Budget Simulator
 
 ## Features
 
